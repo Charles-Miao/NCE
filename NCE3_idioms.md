@@ -2281,3 +2281,93 @@
   - There is no doubt that she is the most qualified person for this job.（毫无疑问，她是这份工作最合适的人选。）
   - There is no doubt that the internet has changed the way we live and work.（毫无疑问，互联网改变了我们生活和工作的方式。）
   - ⚠️ doubt = 怀疑；There is no doubt that... = 毫无疑问……（that 引导同位语从句，that 可省略）；相关句型：There is some doubt whether...（对……是否……有些怀疑）、I have no doubt that...（我毫不怀疑……）、without doubt（毫无疑问地，作状语）
+
+- bad/good/positive etc influence (on somebody) （对某人的）坏/好/积极影响
+  - Her parents had a strong positive influence on her choice of career.（她父母对她的职业选择产生了积极的影响。）
+  - Violent games may have a bad influence on young children.（暴力游戏可能对幼儿产生不良影响。）
+  - A good teacher can leave a lasting good influence on students.（一位好老师能给学生留下持久的好影响。）
+  - ⚠️ influence = 影响（名词/动词）；形容词修饰：good/bad/positive/negative/strong/lasting/deep influence；后接 on/upon sb. 表示对某人的影响；区分 influence（潜移默化的影响）vs effect（直接的效果/后果）vs impact（强烈冲击）
+
+- have an influence on somebody/something 对某人/某事有影响
+  - The Internet has had a huge influence on the way people shop.（互联网对人们的购物方式产生了巨大影响。）
+  - His grandfather had a great influence on his love of music.（他爷爷对他热爱音乐有很大影响。）
+  - Does the weather really have an influence on people's moods?（天气真的会影响人的情绪吗？）
+  - ⚠️ have an influence on/upon = 对……有影响（固定搭配，on 不可换为 to）；同义表达：have an effect on、have an impact on；influence 前可加形容词：have a strong/profound/lasting influence
+
+- be influenced by... 受……影响
+  - His painting style was heavily influenced by Picasso.（他的绘画风格深受毕加索影响。）
+  - Teenagers are easily influenced by what they see on social media.（青少年很容易受到社交媒体上所见内容的影响。）
+  - The decision was influenced by the company's financial situation.（这个决定受到了公司财务状况的影响。）
+  - ⚠️ 被动结构 be influenced by = 被……影响；heavily/deeply/strongly influenced by = 深受……影响；主动式：A influences B = A影响B；区分：be affected by（受……影响，更口语，常指受冲击/波及）
+
+- pride oneself on (doing) something = be proud of 以……为荣；因……而自豪
+  - She prides herself on her ability to stay calm under pressure.（她为自己能在压力下保持冷静而自豪。）
+  - The restaurant prides itself on using only fresh local ingredients.（这家餐厅以只使用新鲜本地食材为荣。）
+  - He prided himself on never being late for work.（他曾以上班从不迟到而自豪。）
+  - ⚠️ pride 此处作动词：pride oneself on (doing) sth. = 以……自夸/自豪（on 后接名词或动名词）；等于 be proud of（proud 是形容词）；pride 作名词：take pride in = 为……感到自豪；注意介词差异：pride oneself **on** / be proud **of** / take pride **in**
+
+- have good/bad taste in sth. 在……方面有好/差的品味
+  - She has excellent taste in clothes—she always looks elegant.（她穿衣品味很好——看起来总是很优雅。）
+  - I'm afraid he has really bad taste in movies; he loves all the worst films.（恐怕他的电影品味真的很差，最烂的片子他都喜欢。）
+  - Having good taste in music doesn't mean you have to like only classical pieces.（音乐品味好并不意味着只能喜欢古典乐。）
+  - ⚠️ taste = 品味、鉴赏力（不可数）；have good/bad/excellent/poor taste in + 事物（in 表示在某方面）；相关：in good/bad taste（得体/不得体，指言行）、to one's taste（合某人口味）、a taste of（尝一口、体验一下）
+
+- exert a subtle/some influence on/over sb. 对某人施加微妙的/某种影响
+  - Background music exerts a subtle influence on customers' shopping habits.（背景音乐对顾客的购物习惯施加着微妙的影响。）
+  - The manager exerted considerable influence over the team's decisions.（经理对团队的决定有相当大的影响力。）
+  - Parents often exert a strong influence on their children without realizing it.（父母常常在不知不觉中对孩子施加很大影响。）
+  - ⚠️ exert = 施加（影响、压力）、运用（权力）；exert influence on/over sb. = 对某人施加影响（比 have an influence 更强调主动施加）；exert pressure on（施加压力）、exert oneself（努力、尽力）；subtle = 微妙的、不易察觉的
+
+- have a subtle mind 头脑敏锐；思维缜密
+  - A good detective must have a subtle mind to notice tiny clues.（优秀的侦探必须头脑敏锐，能注意到细微线索。）
+  - Her success as a lawyer comes from having a subtle mind and sharp memory.（她当律师的成功来自缜密的思维和敏锐的记忆力。）
+  - The professor is known for his subtle mind and careful reasoning.（这位教授以思维缜密、推理严谨著称。）
+  - ⚠️ subtle = 微妙的、敏锐的、不易察觉的；a subtle mind = 敏锐缜密的头脑（能洞察细微差别）；相关：subtle difference（微妙的差别）、subtle flavor（淡淡的味道）、subtly（微妙地，副词）
+
+- classify A as/under B 把 A 归类为 B；把 A 划分到 B 类
+  - The library classifies these books under "modern history".（图书馆把这些书归类到"现代史"之下。）
+  - Biologists classify the whale as a mammal, not a fish.（生物学家把鲸归类为哺乳动物，而不是鱼类。）
+  - The report classified the products into three categories by price.（报告按价格把产品分为三类。）
+  - ⚠️ classify = 分类、归类；classify A as B = 把A归类为B（as 后接类别名称/身份）；classify A under B = 把A归入B类目之下（under 后接类目体系）；classify A into... = 把A分成若干类；classification = 分类（名词）、classified = 分类的、机密的
+
+- say the magic word 说暗号；说"请"（教小孩礼貌用语）
+  - If you want a cookie, say the magic word first—"please"!（想吃饼干就先说那个有魔力的词——"请"！）
+  - "Say the magic word," Mom reminded the little boy before opening the gift.（妈妈在打开礼物前提醒小男孩："说那个神奇的词。"）
+  - In the story, the door only opens when you say the magic word.（故事里，只有说出暗号门才会打开。）
+  - ⚠️ 字面"说那个有魔力的词"，两层用法：① 日常生活中家长逗小孩说 please（请）/ thank you（谢谢）等礼貌用语 ② 童话/故事里指开门或施法的暗号、咒语；相关：magic words（礼貌用语的统称）、open sesame（芝麻开门）
+
+- free samples of sth. 某物的免费样品
+  - The supermarket was giving away free samples of cheese near the entrance.（超市在入口附近派发免费奶酪试吃。）
+  - I received free samples of the new skincare product in the mail.（我收到了邮寄来的新护肤品免费试用装。）
+  - Companies often offer free samples of their products to attract new customers.（公司经常提供产品免费样品来吸引新顾客。）
+  - ⚠️ sample = 样品、试用品；free sample = 免费样品/试用品；a sample of sth. = ……的样品；相关：give away free samples（派发免费样品）、sample size（样品规格/试用装容量）；sample 也可作动词 = 品尝、抽样
+
+- devise a way/plan to 想出办法/计划去……
+  - Engineers devised a clever way to reduce the machine's energy use.（工程师们想出了一个降低机器能耗的巧妙办法。）
+  - We need to devise a plan to finish the project before the deadline.（我们需要制定一个在截止日期前完成项目的计划。）
+  - She devised a way to organize the files so that anyone could find them quickly.（她想出了一套整理文件的办法，让任何人都能快速找到。）
+  - ⚠️ devise = 设计、想出（计划、方法、装置），强调创造性和巧思；devise a way/plan/method/scheme to do sth.；区分：device（装置、设备，名词，发音相同 /dɪˈvaɪs/）vs devise（动词，设计、发明）
+
+- capture the attention of sb. = capture sb's attention 吸引某人的注意力
+  - The bright red advertisement immediately captured the attention of passers-by.（鲜红的广告立刻吸引了路人的注意。）
+  - Her amazing story captured the attention of the whole nation.（她精彩的故事吸引了全国人民的关注。）
+  - A good opening sentence is key to capturing the reader's attention.（好的开篇句是抓住读者注意力的关键。）
+  - ⚠️ capture = 捕获、抓住（本义抓捕，引申为吸引、赢得）；capture one's attention = 吸引注意力；同义表达：attract/draw/grab one's attention；相关：capture one's imagination（激发想象力）、capture the market（占领市场）
+
+- in the boot of sb's car 在某人汽车的后备箱里
+  - We put all the luggage in the boot of the car before setting off.（出发前我们把所有行李放进了汽车后备箱。）
+  - He kept a spare tire and some tools in the boot of his car.（他在汽车后备箱里放了备胎和一些工具。）
+  - The stolen goods were found hidden in the boot of the suspect's car.（赃物被发现藏在嫌疑人车辆的后备箱里。）
+  - ⚠️ boot = 汽车后备箱（英式）；美式英语用 trunk；相关：boot 还有"靴子"和"启动电脑"之意；in the boot of the car = 在后备箱里；对比：in the glove compartment（在储物箱里）、on the back seat（在后座上）
+
+- It is anticipated that + 句子 据预计……；人们预期……
+  - It is anticipated that the new high-speed railway will open next spring.（据预计，新高铁将于明年春天开通。）
+  - It is anticipated that temperatures will drop sharply over the weekend.（预计周末气温将骤降。）
+  - It is widely anticipated that the company will announce a new product soon.（人们普遍预计该公司很快会发布新产品。）
+  - ⚠️ anticipate = 预期、预料（比 expect 更正式）；It is anticipated that... = 据预计……（it 作形式主语，that 引导真正的主语从句，常见于新闻、报告等正式文体）；类似句型：It is expected/reported/said that...
+
+- sb. anticipate that + 句子 某人预计/预料……
+  - Experts anticipate that the housing market will slow down next year.（专家预计明年房地产市场将会放缓。）
+  - We didn't anticipate that so many people would attend the event.（我们没料到会有这么多人参加活动。）
+  - The coach anticipated that the opponent would attack from the left.（教练预料对手会从左路进攻。）
+  - ⚠️ anticipate that 从句 = 预计、预料（主动句式，主语通常是人或机构）；anticipate 后还可接名词/动名词：anticipate doing sth.（预计做某事，不接不定式）；区分 anticipate（提前预料、有所准备）vs expect（期待、认为会发生，更常用）
