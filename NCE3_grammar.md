@@ -388,3 +388,105 @@ The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语
 | 让步状语从句 | 无论何时 | no matter when, at any time |
 
 > ⚠️ 类似的词：whatever（无论什么）、wherever（无论哪里）、whoever（无论是谁）、whichever（无论哪个）、however（无论怎样）都可以引导让步状语从句，表示" no matter + 疑问词"。
+
+---
+
+## as 引导的倒装句表让步
+
+**含义：** as 引导让步状语从句时，必须使用倒装结构，将表语、状语或动词原形提到 as 前面，表示"虽然、尽管"（= although/though）。这是 NCE3 的重点语法，也是考试高频考点。
+
+### 用法 1：Much as..., + 句子（让步状语从句）
+
+Much as = although/though，引导让步状语从句，**不需要倒装**，直接放在句首，表示"虽然很……"。
+
+- **Much as** I like Paris, I wouldn't want to live there permanently.（虽然我很喜欢巴黎，但我不想长期住在那里。）
+- **Much as** she hated the idea, she had to admit he was right.（尽管她很讨厌这个主意，但她不得不承认他是对的。）
+- **Much as** I admire him as a writer, I do not like him as a man.（虽然作为作家我很钦佩他，但作为一个人我并不喜欢他。）
+
+> ⚠️ Much as 后面通常接表示情感、喜好的动词（like、admire、hate、respect、appreciate 等），语气比 although 更文雅、更书面。
+
+### 用法 2：[adj. / 名词(无冠词) / v.] + as + 主语 + 谓语，主句（倒装结构）
+
+这是最核心的 as 让步倒装句型。将从句中的**形容词、名词（去掉冠词）或动词原形**提到句首，as 放在被提前的成分之后。
+
+#### ① 形容词提前
+
+- **Tired as** he was, he stayed up late to finish the report.（虽然他很累，但还是熬夜完成了报告。）
+- **Beautiful as** the painting is, it is not worth that much money.（虽然这幅画很美，但不值那么多钱。）
+- **Young as** she is, she has already published three novels.（尽管她很年轻，却已经出版了三部小说。）
+
+#### ② 名词提前（必须去掉冠词 a/an/the）
+
+- **Child as** he is, he knows a lot about computers.（虽然他还是个孩子，却对电脑懂得很多。）
+- **Expert as** she is, she still makes mistakes sometimes.（尽管她是专家，有时也会犯错。）
+- **King as** he was, he was unhappy and lonely.（虽然他是国王，却并不快乐，而且很孤独。）
+
+> ⚠️ 名词提前时，**冠词必须省略**，即使是单数可数名词也不加 a/an/the，这是最容易考的陷阱。
+
+#### ③ 动词原形提前
+
+- **Try as** he might, he could not solve the math problem.（不管他怎么努力，都解不出这道数学题。）
+- **Search as** they would, they found nothing in the cave.（无论他们怎么搜寻，在洞穴里什么也没找到。）
+- **Fail as** I did, I would never give up trying.（虽然我失败了，但我绝不会放弃尝试。）
+
+> ⚠️ 动词提前时，从句通常搭配 may/might/will/would/can/could 等情态动词，结构为"V. + as + 主语 + 情态动词"。
+
+### 用法 3：as (so) much as + 变体
+
+as much as / so much as 也可引导让步，表示"尽管、虽然"，相当于 much as，语气更强调。
+
+- **As much as** I respect your opinion, I have to disagree this time.（虽然我很尊重你的意见，但这次我不得不反对。）
+- **So much as** she wanted to help, she didn't know what to do.（尽管她很想帮忙，却不知道该做什么。）
+- **As much as** I enjoy traveling, I hate the long flights.（虽然我喜欢旅行，却讨厌长途飞行。）
+
+> ⚠️ as much as 在口语和书面语中都常用；so much as 语气稍强、稍正式。两者后接句子时都表让步，注意与表程度的 as much as（多达、和……一样多）区分，需根据语境判断。
+
+### 用法 4：though / that 替换 as
+
+在这种倒装让步结构中，**as 可以用 though 或 that 替换**，意义和结构完全相同；但 although 不能这样用。
+
+- **Tired though** he was, he kept on working.（= Tired as he was...）（尽管很累，他仍继续工作。）
+- **Child that** he is, he can answer this difficult question.（= Child as he is...）（虽然是个孩子，他却能回答这个难题。）
+- **Try though** she might, she couldn't open the locked door.（= Try as she might...）（无论她怎么试，都打不开那扇锁着的门。）
+
+> ⚠️ 三个引导词的倒装用法对比：
+>
+> | 引导词 | 能否倒装表让步 | 备注 |
+> |---|---|---|
+> | as | ✅ 必须倒装 | 最常考 |
+> | though | ✅ 可以倒装，也可以不倒装 | 最灵活 |
+> | that | ✅ 可以倒装 | 较书面、少见 |
+> | although | ❌ 不能倒装 | 只能用正常语序 |
+
+### 用法 5：让步状语从句 VS 原因状语从句（as 的歧义辨析）
+
+as 既可以引导**让步状语从句**（虽然），也可以引导**原因状语从句**（因为），结构可能完全一样，必须根据**逻辑关系和句意**判断。
+
+| 类型 | 含义 | 判断依据 | 例句 |
+|------|------|----------|------|
+| **让步状语从句** | 虽然、尽管 | 主从句语义**转折、对比** | Tired **as** he was, he worked on.（虽然累，他还是继续工作。） |
+| **原因状语从句** | 因为、由于 | 主从句语义**因果、顺承** | Tired **as** he was, he went to bed early.（因为累了，他早早睡了。） |
+
+更多对比例句：
+
+- **Young as** he was, he was chosen as team leader.【让步】（虽然他年轻，却被选为队长。——转折：年轻本不该当队长）
+- **Young as** he was, he was not allowed to drive.【原因】（因为他还小，所以不允许开车。——因果：年纪小是不能开车的原因）
+- **Experienced as** she is, she still takes training courses.【让步】（尽管她经验丰富，仍参加培训课程。——转折）
+- **Experienced as** she is, she solved the problem quickly.【原因】（因为她经验丰富，很快就解决了问题。——因果）
+
+> ⚠️ 辨析技巧：把 as 替换成 although 句意通顺 → 让步从句；替换成 because 句意通顺 → 原因从句。
+>
+> - Tired as he was, he worked on. → Although he was tired... ✅ 让步
+> - Tired as he was, he went to bed early. → Because he was tired... ✅ 原因
+
+### 语法点总结
+
+| 结构 | 含义 | 关键规则 |
+|------|------|----------|
+| Much as + 句子 | 虽然很…… | 不倒装，接情感动词 |
+| adj. + as + 主 + 谓 | 虽然…… | 形容词提前 |
+| n.(无冠词) + as + 主 + 谓 | 虽然是…… | 名词提前，**必须省略冠词** |
+| v. + as + 主 + 情态动词 | 无论怎么…… | 动词原形提前 |
+| as much as / so much as + 句子 | 尽管…… | = much as |
+| though / that 替换 as | 同义倒装 | although 不能替换 |
+| as 让步 vs 原因 | 虽然 / 因为 | 靠逻辑关系判断 |
