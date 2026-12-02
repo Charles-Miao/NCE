@@ -2371,3 +2371,51 @@
   - We didn't anticipate that so many people would attend the event.（我们没料到会有这么多人参加活动。）
   - The coach anticipated that the opponent would attack from the left.（教练预料对手会从左路进攻。）
   - ⚠️ anticipate that 从句 = 预计、预料（主动句式，主语通常是人或机构）；anticipate 后还可接名词/动名词：anticipate doing sth.（预计做某事，不接不定式）；区分 anticipate（提前预料、有所准备）vs expect（期待、认为会发生，更常用）
+
+- avoid being done 避免被……；以免遭到……
+  - Wear a seat belt to avoid being injured in an accident.（系好安全带，以免在事故中受伤。）
+  - The celebrity wore a mask to avoid being recognized by fans.（这位名人戴了口罩，以免被粉丝认出来。）
+  - He left the office early to avoid being asked to work overtime.（他早早离开办公室，以免被要求加班。）
+  - ⚠️ avoid = 避免、躲开，后接名词或动名词（不接不定式）；avoid being done 是动名词的被动式，表示"避免被……"；主动形式：avoid doing sth.（避免做某事）；类似接动名词的动词：enjoy、mind、practice、suggest、finish 等
+
+- be free to do sth. 可以自由做某事；不受约束地做某事
+  - You are free to leave at any time if you don't like the plan.（如果你不喜欢这个计划，随时可以离开。）
+  - After finishing her exams, she was free to do whatever she wanted.（考完试后，她可以自由做任何想做的事。）
+  - Feel free to ask questions during the presentation.（演示过程中大家可以随时提问。）
+  - ⚠️ be free to do = 有自由、不受限制地做某事；feel free to do = 请随意做（客气用语，常用于邀请）；区分：be free of/from sth. = 摆脱、没有……（free of charge 免费）；freedom = 自由（名词）
+
+- In sb's efforts to do sth. 在某人努力做某事的过程中
+  - In his efforts to improve his English, he reads two articles every morning.（在努力提高英语的过程中，他每天早上读两篇文章。）
+  - In their efforts to reduce costs, the company cut several unnecessary projects.（在努力降低成本的过程中，公司砍掉了几个不必要的项目。）
+  - Scientists have made many discoveries in their efforts to find a cure.（科学家们在努力寻找疗法的过程中有了许多发现。）
+  - ⚠️ effort = 努力；in one's efforts to do sth. = 在某人努力做某事时（介词短语作状语）；相关搭配：make an effort to do（努力做）、make every effort（竭尽全力）、with/without effort（费力地/轻松地）
+
+- get something for nothing 不劳而获；免费得到某物
+  - You can't expect to get something for nothing—success requires hard work.（别指望不劳而获——成功需要努力。）
+  - He got the concert ticket for nothing because his friend works at the venue.（他免费拿到了演唱会门票，因为他朋友在场馆工作。）
+  - There is no such thing as getting something for nothing in the real world.（现实世界里没有不劳而获这种事。）
+  - ⚠️ 习语，字面"无付出而得到东西"，即不劳而获、免费捞好处；for nothing = 免费地、白白地；类似表达：there's no such thing as a free lunch（天下没有免费的午餐）；反义：pay through the nose（花大价钱）
+
+- enable sb. to do sth. 使某人能够做某事
+  - The new software enables us to finish the report in half the time.（新软件使我们能用一半的时间完成报告。）
+  - The scholarship enabled her to study abroad without worrying about money.（奖学金使她能够出国留学而不用担心钱的问题。）
+  - Internet technology enables people to work from anywhere in the world.（互联网技术使人们能够在世界任何地方工作。）
+  - ⚠️ enable = 使能够、使成为可能（动词，由 en- + able 构成）；enable sb. to do sth. = 使某人有能力/机会做某事；区分：able（能够的，形容词）→ be able to do；ability（能力，名词）；disable = 使失去能力、使残疾
+
+- A have made it possible for sb. to do sth. A 使某人做某事成为可能
+  - The internet has made it possible for small businesses to reach customers worldwide.（互联网使小企业接触到全球客户成为可能。）
+  - Modern medicine has made it possible for people to live much longer than before.（现代医学使人们比以前长寿得多成为可能。）
+  - Video calls have made it possible for families separated by distance to see each other every day.（视频通话使相隔两地的家人每天见面成为可能。）
+  - ⚠️ 固定句型：make it possible for sb. to do sth.；it 是形式宾语，真正宾语是后面的 for sb. to do sth.；类似结构：find/think/consider it + adj. + for sb. to do；被动式：It has been made possible (that...)
+
+- come along 一起来；进展；出现
+  - We're going to the café—would you like to come along?（我们要去咖啡馆，你想一起去吗？）
+  - How is your new project coming along?（你的新项目进展如何？）
+  - Take every opportunity that comes along.（抓住出现的每一个机会。）
+  - ⚠️ come along 多义：① 一起去、随同 ② 进展、进步（常用进行时 be coming along） ③ 出现、到来（指机会等）；相关短语：come across（偶遇）、come up with（想出主意）、come true（实现）
+
+- buy sth. from sb. 从某人处买某物
+  - I bought this laptop from a friend who was upgrading his computer.（我从一个要换新电脑的朋友那里买了这台笔记本。）
+  - Farmers sell fresh vegetables directly to customers, and customers buy them from the farmers.（农民直接把新鲜蔬菜卖给顾客，顾客从农民手里购买。）
+  - She prefers buying books from local bookstores rather than online.（她更喜欢从当地书店而不是网上买书。）
+  - ⚠️ buy sth. from sb./sp. = 从某人/某处买某物（from 表来源）；对应：sell sth. to sb.（把某物卖给某人）；相关：buy sb. sth. = buy sth. for sb.（给某人买某物，双宾语）；buy 的过去式/过去分词：bought
