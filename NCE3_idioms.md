@@ -2419,3 +2419,129 @@
   - Farmers sell fresh vegetables directly to customers, and customers buy them from the farmers.（农民直接把新鲜蔬菜卖给顾客，顾客从农民手里购买。）
   - She prefers buying books from local bookstores rather than online.（她更喜欢从当地书店而不是网上买书。）
   - ⚠️ buy sth. from sb./sp. = 从某人/某处买某物（from 表来源）；对应：sell sth. to sb.（把某物卖给某人）；相关：buy sb. sth. = buy sth. for sb.（给某人买某物，双宾语）；buy 的过去式/过去分词：bought
+
+- question/doubt the wisdom of (doing) something 质疑（做）某事是否明智
+  - Many experts question the wisdom of building so many factories near the river.（许多专家质疑在河边建这么多工厂是否明智。）
+  - I doubt the wisdom of investing all your savings in one single stock.（我怀疑把全部积蓄投到一只股票上是否明智。）
+  - Few people dared to question the wisdom of the chairman's decision.（很少有人敢质疑主席决定的明智性。）
+  - ⚠️ wisdom = 智慧、明智；question/doubt the wisdom of (doing) sth. = 质疑……是否明智（礼貌地表达反对）；区别 question（质疑、提出疑问）vs doubt（怀疑、不相信）；相关：wise（明智的，形容词）、It is wise to do（做……是明智的）
+
+- give sb. spiritual comfort 给予某人精神慰藉
+  - Religion gave him spiritual comfort during the hardest years of his life.（在他人生最艰难的岁月里，宗教给了他精神慰藉。）
+  - Music can give spiritual comfort to people who feel lonely.（音乐能给孤独的人带来精神慰藉。）
+  - Her grandmother's letters gave her great spiritual comfort while she studied abroad.（留学期间，奶奶的来信给了她极大的精神安慰。）
+  - ⚠️ spiritual = 精神的、心灵的（反义词 material 物质的、physical 身体的）；comfort = 安慰、慰藉（名词/动词）；相关：give/offer/provide comfort to sb.（给予安慰）、live in comfort（生活舒适）、comfortable（舒适的，形容词）
+
+- grudge doing something 不情愿做某事；勉强做某事
+  - He grudges paying so much for a room that small.（他不情愿为那么小的房间付这么多钱。）
+  - She grudged sharing her office with the new colleague.（她很不乐意和新同事共用办公室。）
+  - I don't grudge helping him, but he never even says thank you.（我倒不是不愿帮他，可他连句谢谢都不说。）
+  - ⚠️ grudge 作动词 = 吝惜、不情愿做，后接动名词（不接不定式）；否定句中 don't grudge doing = 不介意做；grudge 也可作名词 = 怨恨、积怨（见下条）
+
+- have/hold a grudge against sb. 对某人心怀怨恨；记仇
+  - She has held a grudge against him ever since he betrayed her trust.（自从他辜负了她的信任，她就一直对他怀恨在心。）
+  - He's not the kind of person who holds grudges—he forgives and forgets quickly.（他不是那种爱记仇的人——他很快就原谅并忘记了。）
+  - I don't have any grudge against my former boss, even though we disagreed a lot.（虽然分歧很多，我对前老板并无怨恨。）
+  - ⚠️ grudge 作名词 = 怨恨、积怨；have/hold/bear a grudge against sb. = 对某人记仇；hold a grudge 强调长期记恨；相关：grudge match（恩怨对决）；形容词 grudging = 勉强的（grudging apology 勉强的道歉）
+
+- die/treat/do sth. with dignity 有尊严地死去/对待/做某事
+  - Every patient has the right to be treated with dignity.（每个病人都有权利得到有尊严的对待。）
+  - He faced his illness bravely and died with dignity.（他勇敢面对疾病，有尊严地离去。）
+  - Even under great pressure, she handled the crisis with dignity.（即使在巨大压力下，她仍有尊严地处理了这场危机。）
+  - ⚠️ dignity = 尊严、庄重（不可数名词）；with dignity = 有尊严地、体面地（作方式状语）；相关：stand on one's dignity（摆架子、保持尊严）、beneath one's dignity（有失身份）、dignified = 有尊严的、庄重的（形容词）
+
+- have consequences 产生后果；有影响
+  - Every choice you make in life has consequences.（人生中你做的每个选择都会产生后果。）
+  - Driving after drinking can have serious consequences, including losing your license.（酒后驾车可能造成严重后果，包括吊销驾照。）
+  - Don't worry—this small mistake won't have any long-term consequences.（别担心——这个小错误不会有任何长期影响。）
+  - ⚠️ consequence = 后果、结果（通常指不好的或随某事而来的结果）；have consequences = 有后果；常见搭配：serious/important/long-term consequences；相关：as a consequence（= as a result 因此）、in consequence of（由于）、consequently（因此，副词）
+
+- be afflicted with/by something 受某事折磨；为……所苦
+  - The old man has been afflicted with arthritis for over twenty years.（这位老人受关节炎折磨已有二十多年。）
+  - The region is afflicted by drought every summer.（这个地区每年夏天都饱受干旱之苦。）
+  - She was afflicted with a sense of guilt long after the accident.（事故过去很久，她仍深受内疚感的折磨。）
+  - ⚠️ afflict = 使受痛苦、折磨（动词，常用被动 be afflicted with/by）；with 后常接疾病，by 后可接灾难、问题；区分 afflict（折磨，动词）vs inflict（使遭受、施加，inflict sth. on sb.）；affliction = 痛苦、苦恼（名词）
+
+- with great/considerable ease (= very easily) 轻松地；轻而易举地
+  - The experienced engineer solved the problem with great ease.（经验丰富的工程师轻松地解决了这个问题。）
+  - She passed the final exam with considerable ease, thanks to months of preparation.（多亏数月的准备，她轻而易举地通过了期末考试。）
+  - He lifted the heavy box with surprising ease.（他以惊人的轻松举起了那个重箱子。）
+  - ⚠️ ease = 容易、不费力（名词）；with ease = 容易地（= easily）；with great/considerable/surprising ease = 非常轻松地；反义短语：with (great) difficulty（费力地）；相关：ill at ease（局促不安）、at ease（自在、放松）
+
+- love of nature 对大自然的热爱
+  - Her love of nature started when she spent summers on her grandparents' farm.（她对大自然的热爱始于在祖父母农场度过的那些夏天。）
+  - The poet expressed his deep love of nature in almost every poem.（这位诗人几乎在每首诗里都表达了对大自然的热爱。）
+  - Camping in the mountains strengthened the children's love of nature.（在山里露营加深了孩子们对大自然的热爱。）
+  - ⚠️ love of sth. = 对……的热爱（of 表对象）；类似结构：love of music/learning/freedom；区分 fall in love with sb.（爱上某人）；相关：nature（大自然，不加冠词 the）、natural（自然的，形容词）
+
+- speak of/treat sb./sth. with contempt 以轻蔑的口吻谈论/蔑视地对待某人或某事
+  - He spoke of his former partner with obvious contempt.（他带着明显的轻蔑谈起前任合伙人。）
+  - The wealthy lady treated the waiter with contempt, which made everyone uncomfortable.（那位富婆蔑视地对待服务员，让所有人都很不舒服。）
+  - Anyone who cheats will be treated with contempt by the whole team.（任何作弊的人都会被全队看不起。）
+  - ⚠️ contempt = 轻视、蔑视（不可数名词）；with contempt = 轻蔑地；相关：beneath contempt（不值一顾、令人不齿）、hold sb. in contempt（鄙视某人）、contempt of court（藐视法庭）；contemptuous = 轻蔑的（形容词）
+
+- be/feel/get/become envious of sb. 羡慕/嫉妒某人
+  - She was envious of her sister's long hair and elegant dress.（她羡慕姐姐的长发和优雅的裙子。）
+  - I don't feel envious of rich people—money doesn't always bring happiness.（我不羡慕有钱人——金钱并不总能带来幸福。）
+  - He became envious of his colleague after she got the promotion he wanted.（同事得到了他想要的晋升后，他开始嫉妒她。）
+  - ⚠️ envious = 羡慕的、嫉妒的；be/feel envious of sb./sth. = 羡慕某人/某物；区分 envy（动词/名词：envy sb. sth. 或 envy sb. for sth.）；envious 偏"羡慕（中性）"，jealous 偏"嫉妒（含吃醋、戒备意味）"
+
+- live by doing sth. 靠做某事为生；以做某事为活
+  - The old fisherman lived by catching fish in the nearby lake.（老渔夫靠在附近的湖里捕鱼为生。）
+  - She lives by writing novels for young readers.（她靠给年轻读者写小说为生。）
+  - In those days, many villagers lived by selling handmade baskets.（那时候，许多村民靠卖手工篮子为生。）
+  - ⚠️ live by + doing = 靠……谋生（by 表示手段、方式）；同义表达：make a living by doing、earn a living by doing；注意区分 live on sth.（以……为食/靠……钱生活：live on rice、live on a small salary）；另外 live by 还有"恪守（原则）"之意：live by one's principles
+
+- in the light of sth. / in light of 鉴于；考虑到
+  - In light of the bad weather, the sports meeting has been postponed.（鉴于天气恶劣，运动会已推迟。）
+  - The policy was changed in the light of new scientific evidence.（考虑到新的科学证据，政策做了调整。）
+  - In the light of recent events, we need to review our security measures.（鉴于最近的事件，我们需要重新审视安全措施。）
+  - ⚠️ 介词短语 = 考虑到、鉴于（= considering / taking into account）；英式常用 in the light of，美式常省略 the 写作 in light of；light 在此为比喻义"启示、角度"；相关：come to light（暴露、为人所知）、bring sth. to light（揭露）
+
+- in terms of 在……方面；就……而言
+  - In terms of price, this phone is the best choice on the market.（就价格而言，这款手机是市场上最好的选择。）
+  - The job is not very attractive in terms of salary, but I can learn a lot.（这份工作在薪水方面没什么吸引力，但我能学到很多。）
+  - In terms of natural resources, Brazil is one of the richest countries in the world.（就自然资源而言，巴西是世界上最富有的国家之一。）
+  - ⚠️ term = 术语、方面；in terms of = 从……角度、在……方面（用于限定讨论范围）；相关：in the long/short term（从长期/短期来看）、on good/bad terms with sb.（与某人关系好/差）、come to terms with（接受、妥协）
+
+- It is difficult to do sth. 做某事很困难
+  - It is difficult to learn a foreign language without practicing every day.（不每天练习就很难学好一门外语。）
+  - It is difficult to imagine how people lived before the internet.（很难想象互联网出现之前人们是怎么生活的。）
+  - It was difficult for him to admit that he had made a mistake.（要他承认自己犯了错很困难。）
+  - ⚠️ it 作形式主语，真正主语是后面的不定式 to do sth.；常见变体：It is difficult for sb. to do sth.（对某人来说做某事很难）；同类形容词：easy、hard、important、necessary、possible；类似句型：It is no use doing（做……没用，接动名词）
+
+- seem to be 似乎是；看起来
+  - The man standing at the door seems to be a new employee.（站在门口的那个人似乎是新来的员工。）
+  - The task seemed to be easier than we had expected.（这项任务看起来比我们预想的要容易。）
+  - There seems to be a misunderstanding between the two teams.（两个团队之间似乎存在误会。）
+  - ⚠️ seem = 似乎、看起来（系动词）；seem to be + 名词/形容词 = 似乎是……；口语中 to be 常省略：He seems (to be) tired；相关：It seems that + 从句（似乎……）、there seems to be（似乎有）、seem like（看起来像）
+
+- be the exception to the rule 成为规则的例外；是普遍规律中的特例
+  - Most students struggle with math, but she is the exception to the rule.（大多数学生学数学很吃力，但她是个例外。）
+  - Almost all the old buildings were torn down; the small temple is the exception to the rule.（几乎所有老建筑都被拆了，这座小庙是唯一的例外。）
+  - Successful overnight stories are rare—they are the exception to the rule, not the norm.（一夜成名的故事很罕见——它们是例外，而不是常态。）
+  - ⚠️ exception = 例外；the exception to the rule = 规则之外的特例（固定用介词 to）；相关：without exception（无一例外）、with the exception of（除……之外）、make an exception（破例）；exceptional = 杰出的、例外的（形容词）
+
+- in doing something 在做某事的过程中；做某事时
+  - In solving this problem, we discovered an even bigger issue.（在解决这个问题的过程中，我们发现了一个更大的问题。）
+  - She made several new friends in organizing the charity event.（在组织慈善活动时，她结识了几个新朋友。）
+  - In learning a language, patience and practice are the keys to success.（在学习语言的过程中，耐心和练习是成功的关键。）
+  - ⚠️ in doing sth. = 在做某事时/过程中（介词短语作状语，相当于 when/while doing）；类似结构：on doing sth.（一……就……：On hearing the news, she cried.）、by doing sth.（通过做某事：表方式）
+
+- choose to do sth. 选择做某事；决定做某事
+  - After graduation, she chose to work in her hometown instead of a big city.（毕业后，她选择在家乡而不是大城市工作。）
+  - You can choose to accept the offer or keep looking for other jobs.（你可以选择接受这个 offer，也可以继续找其他工作。）
+  - He chose to stay silent rather than argue with his angry boss.（他选择保持沉默，而不是和愤怒的老板争吵。）
+  - ⚠️ choose = 选择；choose to do sth. = 决定/宁愿做某事（强调主观意愿）；choose between A and B（在两者间选择）、choose A from B（从B中选A）；过去式 chose，过去分词 chosen；相关：choice = 选择（名词）、have no choice but to do（别无选择只能做）
+
+- be free from sth. 免于……；没有……（不好的事物）
+  - The new treatment promises a life free from pain.（这种新疗法有望让人过上没有疼痛的生活。）
+  - No country is completely free from environmental problems.（没有哪个国家能完全免于环境问题。）
+  - The organization aims to create a world free from hunger and war.（该组织致力于创造一个没有饥饿和战争的世界。）
+  - ⚠️ be free from = 摆脱、没有（通常接痛苦、危险、错误等负面名词）；类似 be free of（用法接近：free of charge 免费）；区分 be free to do（自由地做某事，接动作）；相关：freedom from（免于……的自由：freedom from fear 免于恐惧）
+
+- in the open (air) 在户外；在露天
+  - Children love playing in the open air on sunny weekends.（孩子们喜欢在阳光明媚的周末到户外玩耍。）
+  - The village market is held in the open air every Sunday morning.（村里的集市每个周日早上在露天举行。）
+  - We spent the night in the open, looking up at the stars.（我们在户外过夜，仰头望着星星。）
+  - ⚠️ in the open air = 在户外、露天（= outdoors）；in the open 还可比喻"公开地、透明地"：bring the issue out into the open（把问题摆到台面上）；相关：open-air = 露天的（形容词：open-air market 露天市场）、fresh air（新鲜空气）
