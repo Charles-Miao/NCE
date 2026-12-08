@@ -2545,3 +2545,75 @@
   - The village market is held in the open air every Sunday morning.（村里的集市每个周日早上在露天举行。）
   - We spent the night in the open, looking up at the stars.（我们在户外过夜，仰头望着星星。）
   - ⚠️ in the open air = 在户外、露天（= outdoors）；in the open 还可比喻"公开地、透明地"：bring the issue out into the open（把问题摆到台面上）；相关：open-air = 露天的（形容词：open-air market 露天市场）、fresh air（新鲜空气）
+
+- on the deck 在甲板上；在露天平台上
+  - The passengers gathered on the deck to watch the sunset over the sea.（乘客们聚集在甲板上观看海上日落。）
+  - A wooden chair on the deck is the best place to read on a quiet afternoon.（安静的午后，露天平台上的木椅是看书的最佳位置。）
+  - The sailors stood on the deck as the ship slowly entered the harbor.（轮船缓缓驶入港口时，水手们站在甲板上。）
+  - ⚠️ deck = 船的甲板、（户外）木质平台；on deck = 在甲板上；棒球术语中 on deck 表示"下一个上场、准备就绪"；相关：double-decker bus（双层巴士）、a deck of cards（一副纸牌）
+
+- tempt sb. into doing sth. 引诱/诱使某人做某事
+  - The salesman tempted the old lady into buying a vacuum cleaner she didn't need.（推销员诱使老太太买了一台她并不需要的吸尘器。）
+  - Low prices tempted many customers into buying things they hadn't planned to.（低价诱使许多顾客买了原本没打算买的东西。）
+  - He was tempted into signing the contract without reading the fine print.（他被引诱着没看细则就签了合同。）
+  - ⚠️ tempt = 引诱、诱惑；tempt sb. into doing sth. = 诱使某人做某事（into 后接动名词，常指被引入不好的或不明智的行为）；类似结构：persuade/talk/trick/fool sb. into doing；temptation = 诱惑（名词：resist the temptation 抵制诱惑）
+
+- tempt sb. to do sth. 吸引/诱惑某人做某事
+  - The warm weather tempted us to go for a picnic by the lake.（温暖的天气吸引我们去湖边野餐。）
+  - Nothing could tempt him to leave his comfortable home on such a cold day.（这么冷的天，什么都诱惑不了他离开舒适的家。）
+  - The smell of fresh bread tempted me to walk into the bakery.（新鲜面包的香味吸引我走进了面包店。）
+  - ⚠️ tempt sb. to do sth. 用不定式，语气可中性（吸引）可负面（诱惑）；对比：tempt into doing 更强调"被诱入、上当"的结果；形容词 tempting = 诱人的、吸引人的（a tempting offer）
+
+- be tempted to do sth. 忍不住想做某事；很想做某事
+  - I'm tempted to order the chocolate cake, even though I'm on a diet.（虽然在节食，我还是忍不住想点巧克力蛋糕。）
+  - She was tempted to quit her job after the unfair criticism.（受到不公正的批评后，她很想辞职。）
+  - Don't be tempted to check your phone while driving.（开车时别忍不住去看手机。）
+  - ⚠️ be tempted to do = 心里痒痒、很想做（强调有强烈冲动，但未必真做）；常见口语用法：I'm tempted to...（我有点想……）；区分 try to do（努力做）vs be tempted to do（被诱惑想做）
+
+- bargain with sb. 与某人讨价还价；和某人谈判
+  - She spent an hour bargaining with the shop owner over the price of the bag.（她花了一个小时和店主就包的价格讨价还价。）
+  - In this market, tourists are expected to bargain with sellers.（在这个市场里，游客应该和卖家砍价。）
+  - The workers bargained with management for higher wages.（工人们与资方谈判要求加薪。）
+  - ⚠️ bargain 作动词 = 讨价还价、谈判；bargain with sb. (about/over/for sth.) = 就某事与某人讲价/谈判；bargain 作名词 = 便宜货、协议：a real bargain（真划算）、strike/make a bargain（达成交易）；bargain hunter = 淘便宜货的人
+
+- make a bargain with... 与……达成协议/交易
+  - The two companies made a bargain to share the research costs.（两家公司达成协议，共同分担研发费用。）
+  - I'll make a bargain with you: you cook dinner, and I'll wash the dishes.（我跟你做个约定：你做晚饭，我洗碗。）
+  - He made a bargain with the landlord to reduce the rent in exchange for minor repairs.（他和房东达成协议，由他做些小修小补来换取减租。）
+  - ⚠️ make/strike a bargain with sb. = 与某人达成协议（bargain 此处为名词"协议、交易"）；相关：keep one's side of the bargain（履行协议中自己的义务）、a bargain's a bargain（协议就是协议，说话算话）；into the bargain = 此外、再者
+
+- be assailed by sb. 被某人攻击/纠缠；为……所困扰
+  - The president was assailed by reporters as soon as he left the building.（总统一离开大楼就被记者们围攻。）
+  - She was assailed by doubts after turning down the job offer.（拒绝那份工作后，她被种种疑虑所困扰。）
+  - The small town was assailed by a fierce storm last night.（昨晚小镇遭到猛烈风暴的袭击。）
+  - ⚠️ assail = 攻击、困扰（比 attack 更书面，强调猛烈、反复）；be assailed by/with 既可指物理攻击，也可抽象指被疑虑、恐惧、问题等困扰；assailant = 攻击者（名词，法律/新闻常用）
+
+- be inscribed on sth. 被刻写/题写在某物上
+  - The names of the soldiers were inscribed on the stone monument.（士兵们的名字被刻在石碑上。）
+  - A famous poem is inscribed on the wall of the old library.（老图书馆的墙上题着一首名诗。）
+  - The date of their wedding was inscribed on the inside of the rings.（他们的结婚日期刻在戒指内侧。）
+  - ⚠️ inscribe = 刻、题写（正式用语）；be inscribed on + 载体（stone、wall、ring 等表面）；be inscribed with + 内容（The ring was inscribed with her name.）；相关：inscription = 铭文、碑文（名词）
+
+- as a special/personal favor (to sb.) 作为（对某人的）特殊/私人帮忙
+  - As a special favor, the manager allowed us to check into the hotel two hours early.（作为特殊照顾，经理允许我们提前两小时入住酒店。）
+  - I'm telling you this as a personal favor—please don't tell anyone else.（我把这事告诉你算是私下帮你个忙——请别告诉别人。）
+  - Could you work this weekend as a favor to me? I'll cover for you next week.（你能不能帮我个忙这周末上班？下周我替你。）
+  - ⚠️ favor = 帮忙、恩惠；as a special/personal favor (to sb.) = 作为给某人的特殊情面；相关：do sb. a favor（帮某人忙）、owe sb. a favor（欠某人人情）、in favor of（支持、赞成）；注意英式 favour / 美式 favor 拼写差异
+
+- do me a favor 帮我个忙
+  - Could you do me a favor and pass me the salt?（你能帮我个忙把盐递给我吗？）
+  - Do yourself a favor and get a good night's sleep before the exam.（行行好，考试前好好睡一觉吧。）
+  - He did me a huge favor by lending me his car when mine broke down.（我的车坏了，他把车借给我，帮了大忙。）
+  - ⚠️ do sb. a favor = 帮某人忙；do me a favor 常用于句首引出请求；do yourself a favor = 给自己行个方便（劝人做对自己有益的事）；口语中 "Do me a favor!" 还可表示不满："行了吧！省省吧！"
+
+- It is outrageous (that)... ……太离谱了；太不像话了
+  - It is outrageous that customers have to wait three hours for a simple repair.（顾客修个简单的东西要等三个小时，太离谱了。）
+  - It is outrageous that the price has doubled in just one month.（仅仅一个月价格就翻了一倍，简直不像话。）
+  - It is absolutely outrageous that children are still working in those factories.（那些工厂里仍有童工，真是骇人听闻。）
+  - ⚠️ outrageous = 骇人的、蛮横的、离谱的（outrage 暴怒、暴行 + -ous）；It is outrageous that... 中 that 从句用陈述语气（口语）或 should + 动词原形（正式，表惊讶）；相关：outrage = 愤怒、暴行（名词/动词）、outrageously = 过分地（副词：outrageously expensive 贵得离谱）
+
+- thrust sth. into sw. (my hands) 把某物猛塞进某处（如我的手里）
+  - She thrust the letter into my hands and ran away quickly.（她把信猛地塞到我手里，然后飞快地跑了。）
+  - The waiter thrust the menu into my hand before I even sat down.（我还没坐下，服务员就把菜单塞到了我手里。）
+  - He thrust his hands into his pockets and walked into the cold wind.（他把双手猛地插进衣兜，走进了寒风中。）
+  - ⚠️ thrust = 猛推、塞、刺（动词，过去式/过去分词同形：thrust-thrust-thrust）；thrust sth. into... = 把某物用力塞进/刺入……；相关：thrust at sb.（向某人刺去）、thrust one's way through（挤过人群）；thrust 作名词 = 推力、要点（the main thrust of the argument 论点核心）
