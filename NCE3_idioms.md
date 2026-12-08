@@ -2617,3 +2617,105 @@
   - The waiter thrust the menu into my hand before I even sat down.（我还没坐下，服务员就把菜单塞到了我手里。）
   - He thrust his hands into his pockets and walked into the cold wind.（他把双手猛地插进衣兜，走进了寒风中。）
   - ⚠️ thrust = 猛推、塞、刺（动词，过去式/过去分词同形：thrust-thrust-thrust）；thrust sth. into... = 把某物用力塞进/刺入……；相关：thrust at sb.（向某人刺去）、thrust one's way through（挤过人群）；thrust 作名词 = 推力、要点（the main thrust of the argument 论点核心）
+
+- speed to sp. 急速赶往某地；加速驶向
+  - The ambulance sped to the hospital with its siren blaring.（救护车鸣着警笛急速驶向医院。）
+  - He sped to the airport, but still missed his flight.（他一路加速赶往机场，但还是错过了航班。）
+  - The train sped to the next station in just ten minutes.（火车仅用十分钟就疾驰到了下一站。）
+  - ⚠️ speed 作动词 = 疾行、加速（过去式/过去分词：sped，美式也用 speeded）；speed to + 地点 = 快速赶往；相关：speed up（加速，反义 slow down）、speeding = 超速（名词：get a ticket for speeding 吃超速罚单）
+
+- sb. have no intention of doing sth. 某人无意做某事；不打算做某事
+  - I have no intention of going to the party tonight—I'm too tired.（我今晚无意参加派对——太累了。）
+  - The company has no intention of raising prices this year.（公司今年不打算涨价。）
+  - He said he had no intention of hurting anyone; it was just an accident.（他说自己无意伤害任何人，那只是个意外。）
+  - ⚠️ intention = 意图、打算；have no intention of doing = 完全不打算做（of 后接动名词）；肯定式：have the/every intention of doing（有意做）；相关：with the intention of doing（抱着……的目的）、intentional = 故意的（反义 accidental）
+
+- I can't conceal the fact that + 句子 我无法隐瞒……这一事实
+  - I can't conceal the fact that I'm a little nervous about the interview.（我无法掩饰自己对面试有点紧张这一事实。）
+  - She couldn't conceal the fact that she was disappointed with the result.（她无法掩饰对结果感到失望的事实。）
+  - We cannot conceal the fact that the project is behind schedule.（我们无法隐瞒项目进度落后这一事实。）
+  - ⚠️ conceal = 隐瞒、隐藏（比 hide 正式，呼应 NCE3 已学的 conceal sth. from sb.）；the fact that 引导同位语从句，that 不可省略；类似句型：I can't deny the fact that...（无法否认）、face the fact that...（面对事实）
+
+- sb. be impressed by sth. 某人对某事印象深刻
+  - All the interviewers were impressed by her confidence and clear answers.（所有面试官都对她的自信和清晰的回答印象深刻。）
+  - I was deeply impressed by the beauty of the ancient town.（这座古镇的美给我留下了深刻印象。）
+  - Visitors are always impressed by how clean the city is.（游客总是对这座城市的干净程度赞叹不已。）
+  - ⚠️ impress = 使印象深刻；be impressed by/with sth. = 对……印象深刻（by/with 均可）；主动式：sth. impress sb.；相关：impression = 印象（make/leave an impression on sb. 给某人留下印象）、impressive = 令人印象深刻的（形容词）
+
+- go to great lengths to do sth. 竭尽全力做某事；不遗余力做某事
+  - The company went to great lengths to ensure the safety of its workers.（公司竭尽全力保障员工的安全。）
+  - She went to great lengths to keep the surprise party a secret.（她费尽心机把惊喜派对保密到底。）
+  - Good parents will go to great lengths to give their children a good education.（好父母会不遗余力地让孩子接受良好教育。）
+  - ⚠️ length = 长度；go to great/any/considerable lengths to do = 竭尽全力、想尽办法做（常含"付出很大代价/努力"的意味）；类似表达：do one's utmost to do、spare no effort to do、try every means to do
+
+- prove that + 句子 证明……
+  - The DNA test proved that he was innocent.（DNA 检测证明他是无辜的。）
+  - Research has proved that regular exercise improves memory.（研究已经证明，规律运动能改善记忆力。）
+  - Can you prove that you were at home when the accident happened?（你能证明事故发生时你在家吗？）
+  - ⚠️ prove = 证明、证实（动词）；prove that 从句；prove sb. right/wrong = 证明某人是对的/错的；prove (to be) + adj./n. = 结果证明是……（The plan proved (to be) successful.）；proof = 证据（名词）
+
+- get rid of sb. 摆脱某人；甩掉某人
+  - She couldn't get rid of the salesman who kept following her around.（她甩不掉一直跟着她的推销员。）
+  - The team needs to get rid of players who don't work hard.（球队需要摆脱那些不努力的球员。）
+  - I finally got rid of him by saying I had an urgent meeting.（我谎称有个紧急会议，终于把他打发走了。）
+  - ⚠️ get rid of = 摆脱、除掉、处理掉（对象可以是人、物或坏习惯）：get rid of the old fridge（处理掉旧冰箱）、get rid of the habit of biting nails（改掉咬指甲的习惯）；rid 过去式/过去分词：rid；类似表达：dispose of（处理掉，更正式）
+
+- at the base of sth. 在某物的底部；在……根基处
+  - There is a small café at the base of the mountain.（山脚下有一家小咖啡馆。）
+  - The workers found an old box buried at the base of the wall.（工人们在墙根处发现了一个埋着的旧箱子。）
+  - A crack appeared at the base of the tree after the storm.（暴风雨过后，树根处出现了一道裂缝。）
+  - ⚠️ base = 底部、根基；at the base of = 在……的底部/根基（具体位置）；相关：on the basis of（在……基础上，抽象）、base A on B（把A建立在B之上）、basic = 基本的（形容词）
+
+- let me have it 把它给我；冲我发火（语境决定含义）
+  - Let me have it—I'll take the report to the manager myself.（把它给我吧——我亲自把报告送给经理。）
+  - As soon as he got home, his wife let him have it for forgetting their anniversary.（他一到家，妻子就因为他忘记结婚纪念日而冲他大发雷霆。）
+  - Okay, I know I made a mistake—go ahead, let me have it.（好吧，我知道我犯错了——来吧，要骂就骂吧。）
+  - ⚠️ let me have it 有两层意思，需靠语境判断：① 把东西给我（have = 拿到） ② 痛骂/痛打某人一顿（口语，let sb. have it = 严厉斥责、猛烈攻击）；类似的多义习语需结合上下文
+
+- indicate that + 句子 表明……；显示……
+  - The survey indicates that most people prefer working from home.（调查表明，大多数人更喜欢居家办公。）
+  - Dark clouds indicate that a storm is on the way.（乌云预示着暴风雨即将来临。）
+  - His silence seemed to indicate that he didn't agree with the plan.（他的沉默似乎表明他不同意这个计划。）
+  - ⚠️ indicate = 表明、显示、暗示（比 show 更正式）；indicate that 从句；也可接名词：Research indicates a strong link between diet and health.；相关：indication = 迹象（名词）、indicator = 指示器、指标
+
+- reduce the price to $... 把价格降到……（美元）
+  - The store reduced the price of the TV to $500 during the sale.（促销期间，商店把这台电视的价格降到了500美元。）
+  - He reduced the price to $30 because the chair had a small scratch.（因为椅子有一道小划痕，他把价格降到了30美元。）
+  - Can you reduce the price to $80? Then I'll take it right now.（你能把价格降到80美元吗？那样我马上就买。）
+  - ⚠️ reduce = 降低、减少；reduce sth. to + 数字 = 把……降到某个数值（to 表最终结果）；对比 reduce by + 数字/百分比 = 降低了多少（The price was reduced by 20%. 降了20%）；相关：reduction = 减少、折扣（名词）
+
+- keep doing sth. 持续做某事；反复做某事
+  - She keeps talking about her new job every time we meet.（我们每次见面，她都不停地谈她的新工作。）
+  - Keep trying, and you'll eventually succeed.（继续努力，你最终会成功的。）
+  - My phone keeps freezing—I think I need a new one.（我的手机老是死机——我觉得该换个新的了。）
+  - ⚠️ keep doing = 持续/反复做某事（强调动作不间断或重复发生，接动名词）；类似结构：keep sb. doing（让某人一直做：Don't keep me waiting.）；相关：keep + adj.（保持某种状态：keep healthy）
+
+- keep on doing sth. 继续/坚持做某事；老是做某事（N2L78）
+  - Even though he failed several times, he kept on trying.（尽管失败了好几次，他仍继续尝试。）
+  - My neighbor keeps on playing loud music late at night.（我邻居老是在深夜大声放音乐。）
+  - Keep on walking until you see a red building on your left.（继续往前走，直到看到左边有一栋红色建筑。）
+  - ⚠️ keep on doing 与 keep doing 多数情况下可互换；细微差别：keep on doing 更强调坚持、不顾困难继续，或对反复发生的事带点厌烦语气；on 是副词，加强"持续"意味；相关：carry on doing、go on doing（继续做同一件事，区别 go on to do 接着做另一件事）
+
+- throw up one's arms 举起双手（表示投降、绝望或恼怒）
+  - He threw up his arms in frustration when he saw the broken machine again.（再次看到坏掉的机器时，他沮丧地举起双手。）
+  - The suspect threw up his arms and surrendered to the police.（嫌疑人举起双手向警察投降。）
+  - My mother threw up her arms and said, "I give up—do it your way!"（我妈妈双手一摊说："我不管了——你爱怎么做就怎么做吧！"）
+  - ⚠️ 习语，字面"扬起双臂"，常搭配 in frustration/despair/anger，表示绝望、恼怒、认输；相关：throw up one's hands（同义，更常见美式说法）；注意 throw up 在口语中还有"呕吐"之意，需靠语境区分
+
+- get back to sp. 回到某地
+  - What time did you get back to the hotel last night?（你昨晚几点回到酒店的？）
+  - It took us three hours to get back to the city center in the traffic jam.（堵车中我们花了三个小时才回到市中心。）
+  - Call me as soon as you get back to Shanghai.（你一回到上海就给我打电话。）
+  - ⚠️ get back to + 地点 = 回到某处（= return to）；get back to sb. 还有"回头再答复某人"之意：I'll get back to you tomorrow.（我明天给你答复。）；相关：get back（回来，不及物）、get back on one's feet（东山再起、恢复过来）
+
+- fill A with B 用 B 装满/填满 A
+  - She filled the bottle with warm water before leaving home.（离家前她把瓶子装满了温水。）
+  - The sound of laughter filled the room with joy.（笑声让房间里充满了欢乐。）
+  - The kitchen was filled with the smell of fresh coffee.（厨房里弥漫着新鲜咖啡的香味。）
+  - ⚠️ fill = 装满、填充；fill A with B = 用B填满A（主动）；被动式 be filled with = 充满了……（Her eyes were filled with tears.）；相关：fill in/out a form（填写表格）、a filling meal（一顿管饱的饭）；full of = 充满（形容词短语：The room is full of people.）
+
+- to this day 直到今天；至今
+  - To this day, I still remember the first time I traveled alone.（直到今天，我仍记得第一次独自旅行的情景。）
+  - The cause of the fire remains unknown to this day.（火灾的原因至今仍不清楚。）
+  - To this day, nobody has ever found the buried treasure.（直到今天，也没人找到那批埋藏的宝藏。）
+  - ⚠️ to this day = 至今、直到现在（常与一般现在时或现在完成时连用，放句首时用逗号隔开）；类似时间短语：up to now、so far、until now（到目前为止，常搭完成时）；相关：to this moment（此刻仍然）
