@@ -2719,3 +2719,51 @@
   - The cause of the fire remains unknown to this day.（火灾的原因至今仍不清楚。）
   - To this day, nobody has ever found the buried treasure.（直到今天，也没人找到那批埋藏的宝藏。）
   - ⚠️ to this day = 至今、直到现在（常与一般现在时或现在完成时连用，放句首时用逗号隔开）；类似时间短语：up to now、so far、until now（到目前为止，常搭完成时）；相关：to this moment（此刻仍然）
+
+- comic book/movie/novel 漫画书/喜剧电影/喜剧小说
+  - He has collected thousands of comic books since he was a teenager.（他从十几岁起已经收集了几千本漫画书。）
+  - The new comic movie made the whole audience laugh from beginning to end.（这部新喜剧电影让全场观众从头笑到尾。）
+  - The novel is actually a comic novel about a clumsy detective in London.（这部小说其实是一本讲述伦敦一位笨侦探的喜剧小说。）
+  - ⚠️ comic = 喜剧的、滑稽的、漫画的；区分：comic（喜剧的，反义 tragic 悲剧的）vs comical（滑稽可笑的，强调引人发笑）；相关：comedy = 喜剧（反义 tragedy 悲剧）、comedian = 喜剧演员、comic strip = 连环漫画
+
+- have a universal appeal 具有普遍吸引力；老少皆宜、雅俗共赏
+  - Classic fairy tales have a universal appeal that crosses cultures and generations.（经典童话具有跨越文化和世代的普遍吸引力。）
+  - The singer's music has universal appeal—both children and grandparents enjoy it.（这位歌手的音乐雅俗共赏——孩子和爷爷奶奶都喜欢。）
+  - Few products have such universal appeal as the smartphone.（很少有产品像智能手机这样具有普遍吸引力。）
+  - ⚠️ universal = 普遍的、全世界的、通用的；appeal = 吸引力（名词，呼应已学的 appeal to sb.）；have universal appeal = 对所有人都有吸引力；相关：universal truth（普遍真理）、universal language（通用语言）
+
+- pester somebody to do something 纠缠/缠着某人做某事
+  - The little boy pestered his father to buy him a new toy car.（小男孩缠着爸爸给他买一辆新玩具车。）
+  - Reporters kept pestering her to answer questions about the scandal.（记者们不断缠着她回答有关丑闻的问题。）
+  - Stop pestering me to go shopping—I'll go when I have time.（别再缠着我去逛街了——我有空自然会去。）
+  - ⚠️ pester = 纠缠、烦扰（反复要求让人厌烦）；pester sb. to do sth. = 缠着某人做某事；也可说 pester sb. for sth.（缠着要某物：The kids pestered me for ice cream.）；类似表达：keep bothering sb. to do、nag sb. to do（唠叨，多用于家人之间）
+
+- dread doing something 害怕/惧怕做某事
+  - I dread speaking in front of a large audience.（我害怕在众多观众面前讲话。）
+  - She dreads going to the dentist because of the drilling sound.（她因为钻牙的声音而惧怕看牙医。）
+  - Many employees dread working overtime during the holiday season.（许多员工害怕节假日期间加班。）
+  - ⚠️ dread = 惧怕、非常担心（语气强于 fear，强调对将发生之事的焦虑）；dread 后接动名词 doing（不接不定式）；也可接名词：dread the exam；dread 作名词：in dread of（害怕……）；dreadful = 可怕的、糟透的（形容词）
+
+- dread somebody doing something 害怕某人做某事；担心某人会做某事
+  - I dread him finding out that I broke his favorite cup.（我害怕他发现我打碎了他最心爱的杯子。）
+  - She dreads her parents reading her diary.（她生怕父母看她的日记。）
+  - We all dread the boss announcing another round of pay cuts.（我们都担心老板宣布又一轮降薪。）
+  - ⚠️ dread sb. doing sth. = 害怕某人做某事（动名词的复合结构，sb. 为 doing 的逻辑主语，口语中可用宾格 him/me，正式场合用所有格 his/my）；与 dread doing 的区别：前者动作发出者是别人，后者是自己
+
+- make a complete/quick/speedy/slow recovery 完全/迅速/缓慢康复；完全/快速恢复
+  - The patient made a complete recovery and went home two weeks later.（病人完全康复，两周后出院回家了。）
+  - With good rest and proper medicine, she made a quick recovery from the flu.（靠着良好休息和对症药物，她很快从流感中康复了。）
+  - The economy made a slow recovery after the financial crisis.（金融危机之后，经济复苏缓慢。）
+  - ⚠️ recovery = 恢复、康复（recover 的名词）；make a ... recovery = 取得……程度的恢复（动词固定用 make）；常见搭配：complete/full recovery（完全康复）、quick/speedy/rapid recovery（迅速恢复）、slow recovery（缓慢复苏）；wish sb. a speedy recovery = 祝某人早日康复
+
+- console sb./yourself that + 句子 安慰某人/自我安慰说……
+  - I consoled myself that at least no one was hurt in the accident.（我自我安慰说，至少事故中没有人受伤。）
+  - She consoled her crying friend that everything would be all right.（她安慰哭泣的朋友说一切都会好起来的。）
+  - He consoled himself that he had tried his best, even though he didn't win.（尽管没赢，他自我安慰说自己已经尽力了。）
+  - ⚠️ console = 安慰、抚慰（动词，注意发音 /kənˈsəʊl/）；console sb. (that...) = 安慰某人（说……）；console oneself with sth. = 用……自我安慰；console 作名词意为"控制台、游戏机"（发音 /ˈkɒnsəʊl/，重音不同）；consolation = 安慰（名词：consolation prize 安慰奖）
+
+- compensate (for something) = make up for 补偿；弥补
+  - The airline compensated us for the delayed flight with a free hotel room.（航空公司用免费酒店房间补偿我们航班延误的损失。）
+  - Nothing can compensate for the loss of a loved one.（什么也无法弥补失去至亲的痛苦。）
+  - His enthusiasm more than compensates for his lack of experience.（他的热情远远弥补了经验的不足。）
+  - ⚠️ compensate = 补偿、赔偿、弥补；compensate (sb.) for sth. = 因某事补偿（某人），介词 for 引出补偿的对象/损失；同义短语 make up for（弥补：make up for lost time 补回失去的时间）；compensation = 补偿、赔偿金（名词：claim compensation 索赔）
