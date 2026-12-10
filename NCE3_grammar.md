@@ -490,3 +490,105 @@ as 既可以引导**让步状语从句**（虽然），也可以引导**原因�
 | as much as / so much as + 句子 | 尽管…… | = much as |
 | though / that 替换 as | 同义倒装 | although 不能替换 |
 | as 让步 vs 原因 | 虽然 / 因为 | 靠逻辑关系判断 |
+
+---
+
+## Whether 引导的主语从句 + 让步状语从句
+
+**含义：** whether 表示"是否、无论"，既可以引导名词性从句（主语从句、宾语从句、表语从句、同位语从句），也可以引导让步状语从句。重点掌握：主语从句中的 whether 不能用 if 替换。
+
+### 用法 1：whether 引导主语从句（不可被 if 替代）
+
+whether 引导的从句作句子主语，常见三种位置：
+
+#### ① whether 直接放句首
+
+- **Whether** he will accept the offer remains unknown.（他是否会接受这个 offer 仍是未知数。）
+- **Whether** the meeting will be held on time depends on the weather.（会议能否按时举行取决于天气。）
+- **Whether or not** she passes the exam, she has done her best.（不管她考试及不及格，她都已经尽力了。）
+
+#### ② it 作形式主语，whether 从句后置
+
+- It is still uncertain **whether** the train will arrive on time.（火车是否会准点到达仍不确定。）
+- It doesn't matter **whether** you come or not.（你来不来都没关系。）
+- It hasn't been decided **whether** we should move to a new office.（我们是否该搬新办公室还没决定。）
+
+#### ③ whether or not / whether... or not 的位置
+
+- **Whether or not** the plan works, we have to try.（无论计划是否奏效，我们都得试。）
+- I'm not sure **whether** he is coming **or not**.（我不确定他来不来。）
+- **Whether** you agree **or not**, I will carry out the plan.（不管你同不同意，我都要执行这个计划。）
+
+> ⚠️ whether vs if 核心区别（名词性从句）：
+>
+> | 场景 | whether | if |
+> |---|---|---|
+> | 引导主语从句放句首 | ✅ | ❌ |
+> | it 形式主语结构中 | ✅ | ✅（口语可） |
+> | 引导宾语从句 | ✅ | ✅ |
+> | 介词后、不定式前、or not 直接连用 | ✅ | ❌ |
+> | 引导表语/同位语从句 | ✅ | ❌ |
+>
+> 一句话记忆：**if 只能引导宾语从句（及 it 形式主语句），其余名词性从句一律用 whether。**
+
+例句对比：
+
+- I haven't decided **whether to accept** the job.（whether + 不定式，不能用 if）
+- We are discussing the question of **whether** the project should continue.（介词 of 后，不能用 if）
+- The question **whether** he is guilty has not been answered.（同位语从句，不能用 if）
+
+### 用法 2：whether 引导让步状语从句
+
+whether...or... 引导让步状语从句，表示"无论……还是……"，相当于 no matter whether...，可放句首或句中。
+
+- **Whether** you like it **or** not, you have to follow the rules.（无论你喜不喜欢，都必须遵守规则。）
+- **Whether** by accident **or** by design, the result was the same.（无论是意外还是故意，结果都一样。）
+- She always looks elegant, **whether** she wears a dress **or** jeans.（她看起来总是很优雅，无论穿裙子还是牛仔裤。）
+- **Whether** you go **or** stay, I will support your decision.（无论你走还是留，我都支持你的决定。）
+
+> ⚠️ 让步从句中的 whether 有时可省略，句子采用倒装（be 动词提前），更书面：
+>
+> - **Be** he friend or enemy, the law treats him equally.（= Whether he is a friend or an enemy...）（无论他是朋友还是敌人，法律一视同仁。）
+> - **Be** it right or wrong, the decision has already been made.（= Whether it is right or wrong...）（不管对错，决定已经做出。）
+
+### 语法点总结
+
+| 用法 | 结构 | 能否用 if |
+|------|------|-----------|
+| 主语从句（句首） | Whether... is... | ❌ |
+| 主语从句（it 形式主语） | It is... whether... | ⚠️ 口语可 |
+| 宾语从句 | I wonder whether/if... | ✅ |
+| 表语/同位语从句 | the question whether... | ❌ |
+| whether + 不定式 / 介词后 | whether to do / of whether | ❌ |
+| 让步状语从句 | whether...or (not) | ❌（if 不能表让步） |
+
+---
+
+## have 的用法：保持（使身体/物体处于某种姿势或状态）
+
+**含义：** have 除了"拥有、使役（have sb. do / have sth. done）、吃、经历"等常见含义外，还可以表示**使自己的身体或某物保持在某个特定的位置或状态**（to put or keep your body or something else in a particular position or state）。
+
+### 用法：have + 宾语 + 介词短语/副词（表示姿势、位置或状态）
+
+- She **had** her back to the camera, so nobody could see her face.（她背对着镜头，所以没人能看到她的脸。）
+- He stood there silently and **had** his head slightly lowered.（他静静地站在那里，头微微低着。）
+- The model **had** her hands on her hips during the photo shoot.（拍照时模特双手叉腰。）
+- Why do you always **have** the TV on while you're studying?（你学习时为什么总让电视开着？）
+- It's rude to **have** your feet on the seat in public transport.（在公共交通上把脚放在座位上是不礼貌的。）
+- The patient **had** his eyes closed and seemed to be asleep.（病人闭着眼睛，似乎睡着了。）
+
+> ⚠️ 此结构中 have 表示"使……保持在某位置/状态"，宾语后接介词短语（on one's hips、to the camera）或副词（on、closed、open），描述的是一个**持续的姿势或状态**，而非一次性动作。
+
+### have 常见用法全景对比
+
+| 用法 | 结构 | 含义 | 例句 |
+|------|------|------|------|
+| 拥有 | have + n. | 有 | I have a car. |
+| 吃/喝 | have + 食物/饮料 | 享用 | have breakfast / have coffee |
+| 经历 | have + n. | 度过、患病 | have a good time / have a cold |
+| 使役（主动） | have sb. do sth. | 让某人做 | I had him fix the bike. |
+| 使役（被动） | have sth. done | 让某事被做/遭遇 | I had my hair cut. |
+| 让某人一直做 | have sb. doing | 使某人持续做 | He had us waiting. |
+| **保持姿势/状态** | **have + 宾语 + 介词短语/副词** | **使……保持某位置/状态** | **She had her eyes closed.** |
+
+> ⚠️ 区分"保持"与使役：have sth. done 强调**动作被完成**（剪头发、修车）；have + 宾语 + 介词/副词强调**状态持续存在**（眼睛闭着、电视开着），没有动作执行者，也不涉及动作的完成。
