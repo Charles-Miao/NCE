@@ -2767,3 +2767,69 @@
   - Nothing can compensate for the loss of a loved one.（什么也无法弥补失去至亲的痛苦。）
   - His enthusiasm more than compensates for his lack of experience.（他的热情远远弥补了经验的不足。）
   - ⚠️ compensate = 补偿、赔偿、弥补；compensate (sb.) for sth. = 因某事补偿（某人），介词 for 引出补偿的对象/损失；同义短语 make up for（弥补：make up for lost time 补回失去的时间）；compensation = 补偿、赔偿金（名词：claim compensation 索赔）
+
+- be bound up with 与……紧密相连；与……息息相关
+  - A country's economic growth is closely bound up with its education system.（一个国家的经济增长与其教育体系紧密相连。）
+  - Her personal life is deeply bound up with her career—she even married her colleague.（她的个人生活与事业密不可分——她甚至嫁给了同事。）
+  - The history of the town is bound up with the rise and fall of the silk trade.（这座小镇的历史与丝绸贸易的兴衰息息相关。）
+  - ⚠️ bound = 被束缚的、密切相关的（bind 的过去分词）；be bound up with = 与……紧密联系（常用 closely/deeply 修饰）；区分：be bound to do = 一定会做、注定要（He is bound to succeed.）；bind = 捆绑、约束（动词原形）
+
+- find it hard to do sth. 发现做某事很困难；觉得难以做某事
+  - I find it hard to get up early on cold winter mornings.（我发现寒冷的冬天早晨很难早起。）
+  - She found it hard to trust anyone after being betrayed.（被背叛之后，她觉得很难再相信任何人。）
+  - Many students find it hard to remember all these English idioms.（许多学生觉得记住所有这些英语习语很难。）
+  - ⚠️ 固定句型：find + it（形式宾语）+ adj. + to do（真正宾语）；同类形容词：easy、difficult、impossible、necessary；类似结构：think/consider/feel it + adj. + to do；对比 It is hard to do（it 作形式主语）
+
+- make sb. laugh to tears 使某人笑出眼泪；把某人逗得笑出泪来
+  - The clown's funny performance made the children laugh to tears.（小丑滑稽的表演把孩子们逗得笑出了眼泪。）
+  - His joke was so funny that it made everyone laugh to tears.（他的笑话太有趣了，把所有人都逗得笑出泪来。）
+  - Looking at the old photos, we laughed to tears at our silly hairstyles.（看着老照片，我们被自己当年傻傻的发型逗得笑出了眼泪。）
+  - ⚠️ to tears 表示"到流泪的程度"，常搭配情绪动词：move sb. to tears（感动得流泪）、bore sb. to tears（无聊得要命）、be moved to tears（被感动落泪）；cry/laugh until one's eyes swell = 哭/笑得眼睛肿起来
+
+- stem from... 起源于……；由……造成
+  - Many of his emotional problems stem from his unhappy childhood.（他的许多情绪问题源于不快乐的童年。）
+  - The conflict between the two countries stems from a border dispute.（两国之间的冲突源于一场边界争端。）
+  - The failure of the project stemmed from poor communication among the teams.（项目的失败是由团队之间沟通不畅造成的。）
+  - ⚠️ stem 作动词 = 起源、源自（主语常为问题、结果，from 后接根源）；同义表达：result from、arise from、originate from；区分 result in（导致，主语是原因）vs result from（起因于，主语是结果）；stem 作名词 = 茎、词干
+
+- come into fashion 开始流行；成为时尚
+  - Long skirts came into fashion again in the 1990s.（长裙在20世纪90年代又开始流行起来。）
+  - Working from home has come into fashion since the pandemic.（疫情以来，居家办公成了一种潮流。）
+  - Every few years, old styles come back into fashion with a new look.（每隔几年，旧款式就会以新面貌重新流行。）
+  - ⚠️ fashion = 时尚、流行；come into fashion = 变得流行（反义 go out of fashion 过时）；相关：in fashion（流行中）、out of fashion（过时了）、fashionable = 流行的（形容词）、follow the fashion（赶时髦）
+
+- base A on B 把 A 建立在 B 的基础上；以 B 为 A 的根据
+  - The movie is based on a true story that happened during the war.（这部电影是根据战争期间发生的真实故事改编的。）
+  - You should base your decisions on facts, not on emotions.（你应该把决定建立在事实而非情绪之上。）
+  - The report is based on a survey of 5,000 customers.（这份报告基于一项对5000名顾客的调查。）
+  - ⚠️ base = 以……为基础；base A on B（主动）；被动式 A be based on B = A以B为基础/根据（更常见）；相关：basis = 基础（名词：on the basis of 根据）、basic = 基本的、database = 数据库
+
+- judge for yourself 你自己判断；自己拿主意
+  - Don't just believe what others say—go and judge for yourself.（别光听别人说——你自己去看看再判断。）
+  - I've shown you both products; now you can judge for yourself which one is better.（两款产品我都给你看了，现在你可以自己判断哪个更好。）
+  - The evidence is clear, so the jury can judge for themselves whether he is guilty.（证据很清楚，陪审团可以自行判断他是否有罪。）
+  - ⚠️ judge = 判断、评判（动词/名词）；judge for oneself = 自己独立判断（for 强调"亲自、为自己"）；相关：as far as I can judge（据我判断）、judging by/from（从……来看：Judging by his accent, he is from the north.）、judgment = 判断（名词）
+
+- do one's best (to do sth.) 尽某人最大努力（做某事）
+  - I'll do my best to finish the report before Friday.（我会尽最大努力在周五前完成报告。）
+  - Don't worry about the result—just do your best.（别担心结果——尽力就好。）
+  - She did her best to stay calm, but her voice still trembled.（她竭力保持冷静，但声音还是在发抖。）
+  - ⚠️ do/try one's best = 尽最大努力（best 前用形容词性物主代词 my/your/his）；同义表达：do one's utmost、make every effort、go to great lengths（呼应已学）；相关：to the best of one's ability（力所能及地）、best of luck（祝好运）
+
+- take heart 振作起来；鼓起勇气
+  - Take heart—failing one exam doesn't mean you're a failure.（振作起来——一次考试不及格并不意味着你是个失败者。）
+  - The team took heart from their coach's encouraging words before the final.（决赛前，教练鼓舞人心的话让队员们重拾信心。）
+  - Investors should take heart from the strong growth in the third quarter.（投资者应从第三季度的强劲增长中获得信心。）
+  - ⚠️ take heart = 受到鼓舞、振作（heart 比喻"勇气、信心"）；take heart from sth. = 从……中获得信心；反义：lose heart（灰心、泄气，注意中间没有 one's）；相关：take sth. to heart（把……放在心上、耿耿于怀）、heart and soul（全心全意地）
+
+- be good for sb. 对某人有益/有好处
+  - Eating more vegetables is good for your health.（多吃蔬菜对你的健康有益。）
+  - A short nap after lunch is good for you.（午饭后小睡一会儿对你有好处。）
+  - The new policy is good for small businesses.（新政策对小企业有利。）
+  - ⚠️ be good for = 对……有好处（for 表对象）；区分：be good at（擅长：good at math）、be good to（对……友好：She is good to me.）、be good with（善于应付：good with children）；反义：be bad for（对……有害）
+
+- in the process 在这个过程中；与此同时
+  - He started fixing the bike and got his hands dirty in the process.（他开始修自行车，过程中弄得满手是油。）
+  - She moved to a new city and, in the process, made many new friends.（她搬到一座新城市，在此过程中结交了许多新朋友。）
+  - The company expanded rapidly and took on a lot of debt in the process.（公司快速扩张，与此同时也背上了大量债务。）
+  - ⚠️ process = 过程、进程；in the process = 在做某事的过程中（常作插入语，用逗号隔开，指伴随前句动作同时发生的事）；相关：in the process of (doing) sth.（正在……的过程中：The house is in the process of being repaired.）、process 作动词 = 加工、处理（process data 处理数据）
