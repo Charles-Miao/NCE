@@ -2833,3 +2833,39 @@
   - She moved to a new city and, in the process, made many new friends.（她搬到一座新城市，在此过程中结交了许多新朋友。）
   - The company expanded rapidly and took on a lot of debt in the process.（公司快速扩张，与此同时也背上了大量债务。）
   - ⚠️ process = 过程、进程；in the process = 在做某事的过程中（常作插入语，用逗号隔开，指伴随前句动作同时发生的事）；相关：in the process of (doing) sth.（正在……的过程中：The house is in the process of being repaired.）、process 作动词 = 加工、处理（process data 处理数据）
+
+- stay overnight 过夜；留宿一晚
+  - We stayed overnight at a small hotel near the airport.（我们在机场附近的一家小旅馆过了夜。）
+  - The train was canceled, so I had to stay overnight in Beijing.（火车取消了，我只好在北京过夜。）
+  - You're welcome to stay overnight if the party ends too late.（如果派对结束太晚，欢迎你留宿一晚。）
+  - ⚠️ overnight = 一夜之间、在整个夜间（副词/形容词）；stay overnight = 过夜、住一晚；相关：an overnight trip（一夜的旅行）、become famous overnight（一夜成名）；同义表达：spend the night
+
+- in the hay 在干草堆里
+  - The tired farmer lay down in the hay and fell asleep quickly.（疲惫的农夫躺在干草堆里，很快就睡着了。）
+  - Children love hiding in the hay on the farm.（孩子们喜欢在农场的干草堆里躲猫猫。）
+  - The tramp slept in the hay to keep warm during the cold night.（流浪汉在寒夜里睡在干草堆里取暖。）
+  - ⚠️ hay = 干草（喂牲口用的，不可数名词）；in the hay = 在干草堆中；相关：make hay while the sun shines（晒草要趁太阳好——趁热打铁，谚语）、haystack（干草堆）、hit the hay（俚语：上床睡觉）
+
+- in the moonlight 在月光下
+  - The lake looked silver and peaceful in the moonlight.（月光下，湖面看起来银光闪闪、宁静安详。）
+  - They walked along the beach in the moonlight, talking about old times.（他们在月光下沿着海滩散步，聊着往事。）
+  - The old castle looked mysterious in the moonlight.（古堡在月光下显得神秘莫测。）
+  - ⚠️ moonlight = 月光（不可数名词，不加 the 之外的冠词，特指时说 the moonlight）；in the moonlight = 在月光下；类似结构：in the sunlight（在阳光下）、in the candlelight（在烛光下）；moonlight 也可作动词 = 兼职、打第二份工（moonlighting）
+
+- suspect (that) + 句子 怀疑/猜想……
+  - I suspect that he is not telling the whole truth.（我怀疑他没有说出全部真相。）
+  - The police suspected that the witness had been threatened.（警方怀疑证人受到了威胁。）
+  - She suspected that her son had already known about the surprise party.（她猜想儿子早就知道惊喜派对的事了。）
+  - ⚠️ suspect 作动词 /səˈspekt/ = 怀疑、猜想（that 常省略）；suspect sb. of (doing) sth. = 怀疑某人做某事（He was suspected of stealing.）；suspect 作名词 /ˈsʌspekt/ = 嫌疑犯（重音前移，名动重音不同）；区分 suspect（怀疑某事为真）vs doubt（怀疑某事不真）
+
+- a regiment of 一大群；一团（士兵）
+  - A regiment of soldiers marched through the square in perfect order.（一团士兵步伐整齐地穿过广场。）
+  - A whole regiment of ants was marching toward the dropped cake.（一大群蚂蚁正朝掉落的蛋糕行进。）
+  - The manager arrived with a regiment of assistants carrying documents.（经理带着一大群抱着文件的助理到了。）
+  - ⚠️ regiment = （军队的）团；a regiment of 本义"一团……"，常夸张地形容"一大群、大批"人或动物；类似量词：a flock of（鸟/羊群）、a herd of（牛群）、a swarm of（蜂群/人群）、an army of（一大群）
+
+- be killed in action 阵亡；在战斗中牺牲
+  - His grandfather was killed in action during the Second World War.（他的祖父在二战期间阵亡。）
+  - The young pilot was killed in action at the age of only 24.（这位年轻的飞行员在战斗中牺牲，年仅24岁。）
+  - The memorial honors all the soldiers killed in action.（这座纪念碑纪念所有阵亡将士。）
+  - ⚠️ action 此处 = 战斗、军事行动；be killed in action = 阵亡（军事术语，常缩写为 KIA = Killed In Action）；相关：go into action（投入战斗）、in action（在战斗中/在运转中：see the machine in action 看机器运转）、take action（采取行动）
