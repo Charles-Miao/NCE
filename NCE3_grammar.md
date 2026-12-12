@@ -592,3 +592,98 @@ whether...or... 引导让步状语从句，表示"无论……还是……"，�
 | **保持姿势/状态** | **have + 宾语 + 介词短语/副词** | **使……保持某位置/状态** | **She had her eyes closed.** |
 
 > ⚠️ 区分"保持"与使役：have sth. done 强调**动作被完成**（剪头发、修车）；have + 宾语 + 介词/副词强调**状态持续存在**（眼睛闭着、电视开着），没有动作执行者，也不涉及动作的完成。
+
+---
+
+## every time 引导时间状语从句（= whenever）
+
+**含义：** every time 作连词短语引导时间状语从句，表示"每次、每当"，相当于 whenever（= each time），强调主句动作在从句动作每次发生时都会重复出现。
+
+### 基本用法
+
+- **Every time** I visit my hometown, I find something new.（每次回老家，我都会发现一些新变化。）
+- **Every time** she hears that song, she thinks of her college days.（每次听到那首歌，她都会想起大学时光。）
+- My little brother asks the same question **every time** he watches this movie.（我弟弟每次看这部电影都会问同一个问题。）
+- **Every time** it rains heavily, this street gets flooded.（每次下大雨，这条街都会积水。）
+
+### 同类时间连词短语
+
+| 连词短语 | 含义 | 例句 |
+|----------|------|------|
+| every time / each time | 每次、每当 | Every time I see him, he's busy. |
+| whenever | 每当；无论何时 | Whenever you need help, call me. |
+| the moment / the minute | 一……就…… | The moment he arrived, the meeting began. |
+| the first/last time | 第一次/最后一次……时 | The first time I flew, I was very nervous. |
+| next time | 下次……时 | Next time you come, bring your sister. |
+
+> ⚠️ 注意：every time 引导从句时**前面不加介词**（不能说 ❌ at every time...）；区分名词短语 every time（每次，可作状语）与连词用法——后面接完整句子时就是连词短语。
+
+---
+
+## wake up to find that + 句子（不定式表结果）
+
+**含义：** 动词 + to do sth. 结构中，不定式表示**出乎意料的结果**，意为"醒来/……之后却发现……"。to find that... 是最典型的结果状语用法。
+
+### 基本结构与例句
+
+- I woke up **to find that** the whole house was quiet.（我醒来后发现整栋房子静悄悄的。）
+- She woke up **to find that** it was already noon.（她醒来发现已经是中午了。）
+- He hurried to the station **only to find that** the train had left.（他匆忙赶到车站，却发现火车已经开走了。）
+- They returned home **to find that** someone had broken in.（他们回到家，发现有人闯进来过。）
+
+### 拓展：to do 表结果的常见动词
+
+此结构不限于 wake up，常用动词还有 come、return、arrive、hurry、live 等：
+
+- He lived **to see** his grandchildren grow up.（他活到了看着孙辈长大。——表结果）
+- She got home **to discover** a letter lying on the floor.（她回到家，发现地上有一封信。）
+- The team played hard **only to lose** by one point.（球队拼尽全力，结果还是以一分之差输了。）
+
+> ⚠️ only to do 专门强调**意外或不愿看到的结果**（only to find / only to see / only to be told）；区分：to do 作结果状语（事后结果）vs in order to do / so as to do（目的状语，事先打算）。
+
+| 结构 | 功能 | 例句 |
+|------|------|------|
+| to do（结果） | 事后发现的结果 | He woke up to find himself in hospital. |
+| only to do | 意外/失望的结果 | I rushed there only to miss him. |
+| in order to do（目的） | 为了做某事 | He got up early in order to catch the bus. |
+
+---
+
+## old / elder / eldest 与 old / older / oldest 的区别
+
+**含义：** 两组词都与"年长"有关，但适用对象和句法功能不同，是 NCE3 的易混点。
+
+### 用法 1：old / older / oldest —— 可修饰人或物，可作表语和定语
+
+- 既适用于**人**，也适用于**物**；
+- 可用于比较级句型 **older than**；
+- 可作表语（be 动词后）也可作定语（名词前）。
+
+- This building is **older than** the one across the street.（这栋楼比街对面那栋旧。——物）
+- My brother is three years **older than** me.（我哥哥比我大三岁。——人，比较）
+- This is the **oldest** museum in the country.（这是全国最古老的博物馆。——物，最高级）
+- I'm **older than** you, so listen to me.（我比你大，听我的。——表语 + than）
+
+### 用法 2：old / elder / eldest —— 只修饰人，主要表示家庭长幼顺序
+
+- 只用于**人**（尤指家庭成员之间），**不能修饰物**；
+- 通常只作**定语**（放在名词前：elder sister 姐姐），不作表语；
+- **不能与 than 连用**——不能说 ❌ elder than，要说 ✅ older than；
+- eldest = 最年长的（排行最大），elder 指两者中较年长的。
+
+- My **elder** sister is a doctor.（我姐姐是医生。——定语，家庭成员）
+- He is the **eldest** of the three brothers.（他是三兄弟中的老大。）
+- Their **eldest** son just started college.（他们的大儿子刚上大学。）
+- ❌ She is elder than me. → ✅ She is **older than** me.（她比我大。——比较句必须用 older）
+
+### 核心对比表
+
+| 对比项 | older / oldest | elder / eldest |
+|--------|----------------|----------------|
+| 修饰对象 | 人 ✅ 物 ✅ | 只修饰人（家庭成员为主） |
+| 能否加 than | ✅ older than | ❌ 不能说 elder than |
+| 句法位置 | 表语、定语均可 | 一般只作定语（名词前） |
+| 含义侧重 | 年龄/年代的实际大小 | 家庭内的长幼排行 |
+| 例句 | My car is older than yours. | My elder brother lives in Beijing. |
+
+> ⚠️ 记忆口诀：**比较用 older than，排行用 elder/eldest；东西新旧只能用 older/oldest。** 美式英语中 elder 用得较少，常直接用 older sister/brother，但 elder than 在任何英语中都是错误的。
