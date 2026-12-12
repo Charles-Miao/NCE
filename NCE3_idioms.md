@@ -2869,3 +2869,57 @@
   - The young pilot was killed in action at the age of only 24.（这位年轻的飞行员在战斗中牺牲，年仅24岁。）
   - The memorial honors all the soldiers killed in action.（这座纪念碑纪念所有阵亡将士。）
   - ⚠️ action 此处 = 战斗、军事行动；be killed in action = 阵亡（军事术语，常缩写为 KIA = Killed In Action）；相关：go into action（投入战斗）、in action（在战斗中/在运转中：see the machine in action 看机器运转）、take action（采取行动）
+
+- for years 多年；好几年
+  - They have been close friends for years.（他们是多年的密友。）
+  - This old clock has worked perfectly for years without any repair.（这座老钟多年来走时精准，从未维修过。）
+  - I haven't heard from him for years—I wonder where he is now.（我好几年没他的消息了——不知他现在在哪里。）
+  - ⚠️ for + 时间段表示动作或状态持续的时间，for years = 多年（常与现在完成时连用）；类似：for ages（好久，口语）、for months/weeks/days；区分 for（持续多久）vs since（自从某时间点：since 2020）
+
+- stay up 熬夜；不睡觉
+  - I stayed up until midnight to finish the report.（我熬夜到午夜才写完报告。）
+  - Students often stay up late before important exams.（学生们常在重要考试前熬夜。）
+  - Don't stay up watching TV—you have an early meeting tomorrow.（别熬夜看电视——你明天一早还有会。）
+  - ⚠️ stay up = 醒着不睡、熬夜；常见搭配：stay up late（熬到很晚）、stay up all night（通宵）；同义表达：sit up（晚睡）、burn the midnight oil（开夜车，习语）；反义：go to bed early（早睡）
+
+- it became an accepted fact that + 句子 ……成了公认的事实
+  - It became an accepted fact that smoking causes serious health problems.（吸烟会导致严重健康问题，这已成了公认的事实。）
+  - It has become an accepted fact that the earth is getting warmer.（地球正在变暖已成为公认的事实。）
+  - It became an accepted fact among scientists that the theory was correct.（该理论是正确的，这在科学家中已成共识。）
+  - ⚠️ accepted = 公认的、被普遍接受的（形容词）；It became an accepted fact that... 中 it 为形式主语，that 引导真正的主语从句；类似句型：It is a well-known fact that...（众所周知的事实是……）、It is widely accepted that...（人们普遍认为……）
+
+- be supposed to 应该；被认为；据说
+  - You are supposed to wear a helmet when riding a motorcycle.（骑摩托车时你应该戴头盔。——规章要求）
+  - The train was supposed to arrive at 8, but it was 30 minutes late.（火车本应8点到，结果晚点了30分钟。——预期与现实不符）
+  - This restaurant is supposed to make the best noodles in town.（据说这家店做的面条是全城最好的。——传闻、普遍看法）
+  - ⚠️ be supposed to do 三层含义：① 按规定/义务应该做 ② 本应发生却没发生（was/were supposed to，常含抱怨） ③ 据说、被普遍认为；否定式 be not supposed to = 不应该、不被允许（You're not supposed to smoke here.）
+
+- remain in (doing) sth. 继续处于……状态；留在……之中
+  - The old castle remains in good condition after 500 years.（这座古堡历经500年仍保存完好。）
+  - The soldier remained in hiding for two years after the war ended.（战争结束后，这名士兵仍躲藏了两年。）
+  - Many small shops remain in business despite competition from large supermarkets.（尽管面临大型超市的竞争，许多小商店仍在经营。）
+  - ⚠️ remain = 保持、仍然是（系动词）；remain in + 名词（in hiding 躲藏中、in business 营业中、in good condition 状态良好、in doubt 不确定）；也可直接接 doing：remain standing（一直站着）、remain unchanged（保持不变，接形容词）；区别 stay 偏口语，remain 更书面
+
+- be none other than 不是别人/别的东西，正是……
+  - The mysterious guest turned out to be none other than the president himself.（神秘嘉宾不是别人，正是总统本人。）
+  - The winner of the competition was none other than my old classmate.（比赛获胜者不是别人，正是我的老同学。）
+  - The letter was from none other than her long-lost brother.（这封信不是别人写的，正是她失散多年的哥哥写的。）
+  - ⚠️ none other than = 正是、恰恰是（用来表示惊讶，强调身份出人意料）；句型结构：主语 + be + none other than + 出人意料的对象；类似强调表达：no other than（同义，较少用）、the very same（正是同一个）
+
+- think it one's duty to do sth. 认为做某事是自己的责任
+  - She thinks it her duty to take care of her elderly parents.（她认为照顾年迈的父母是自己的责任。）
+  - The soldier thought it his duty to protect the villagers.（这名战士认为保护村民是他的职责。）
+  - I think it my duty to point out the mistakes in the report.（我认为指出报告中的错误是我的责任。）
+  - ⚠️ 固定句型：think + it（形式宾语）+ one's duty（宾补）+ to do（真正宾语）；同类名词：think it one's job/responsibility/obligation to do；duty = 责任、义务；相关：on duty（值班）、off duty（下班）、do one's duty（尽本分）
+
+- keep sb. in hiding 把某人藏起来；使某人处于躲藏状态
+  - The family kept the wounded soldier in hiding until the war ended.（这家人把受伤的士兵藏起来，直到战争结束。）
+  - He was kept in hiding by his friends for safety reasons.（出于安全原因，朋友们把他藏了起来。）
+  - The witness remained in hiding until the trial began.（证人一直躲藏到审判开始。）
+  - ⚠️ keep sb. in hiding = 使某人持续躲藏（keep + 宾语 + 介词短语，表持续状态）；in hiding = 躲藏中（固定搭配，hiding 前零冠词）；相关：go into hiding（躲藏起来）、hide-and-seek（捉迷藏）、hide 的过去式 hid、过去分词 hidden
+
+- find it impossible to do sth. 发现做某事是不可能的
+  - I find it impossible to read with so much noise around.（周围这么吵，我觉得根本没法看书。）
+  - She found it impossible to fall asleep before the big interview.（那场重要面试前，她觉得自己不可能睡着。）
+  - Many people find it impossible to give up sugar completely.（许多人发现完全戒糖是不可能的。）
+  - ⚠️ 形式宾语结构：find + it + adj. + to do（真正主语是不定式），与已学的 find it hard to do 同一句型；同类形容词：difficult、easy、necessary、strange；对比形式主语句：It is impossible to do sth.；impossible 不能直接用人作主语（❌ He is impossible to do）
