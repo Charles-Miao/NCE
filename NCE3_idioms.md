@@ -2923,3 +2923,51 @@
   - She found it impossible to fall asleep before the big interview.（那场重要面试前，她觉得自己不可能睡着。）
   - Many people find it impossible to give up sugar completely.（许多人发现完全戒糖是不可能的。）
   - ⚠️ 形式宾语结构：find + it + adj. + to do（真正主语是不定式），与已学的 find it hard to do 同一句型；同类形容词：difficult、easy、necessary、strange；对比形式主语句：It is impossible to do sth.；impossible 不能直接用人作主语（❌ He is impossible to do）
+
+- disregard social conventions 无视社会习俗；不顾社会惯例
+  - The young artist deliberately disregarded social conventions and dressed in bright colors at the formal ceremony.（这位年轻艺术家故意无视社会习俗，在正式典礼上穿得花花绿绿。）
+  - In the 1920s, women who drove cars were seen as disregarding social conventions.（在20世纪20年代，开车的女性被认为不顾社会惯例。）
+  - He disregarded social conventions by asking his boss a direct question at the dinner party.（他在晚宴上直接向老板提问，不顾社交惯例。）
+  - ⚠️ disregard = 无视、不理会（动词/名词，比 ignore 更正式，强调故意忽视规则）；convention = 习俗、惯例、大会（可数/不可数）；social conventions = 社会习俗（常用复数）；相关：conventional = 传统的、惯例的（形容词）、the Geneva Convention（日内瓦公约）
+
+- be conscious of (doing) something 意识到（做了）某事；察觉到
+  - She was suddenly conscious of everyone staring at her.（她突然意识到所有人都在盯着她看。）
+  - He was conscious of being followed, so he walked faster.（他察觉到自己被跟踪，于是加快了脚步。）
+  - I'm very conscious of my limited vocabulary when I speak English.（说英语时，我很清楚自己的词汇量有限。）
+  - ⚠️ conscious = 有意识的、察觉到的；be conscious of (doing) sth. = 意识到……（of 后接名词或动名词）；相关：self-conscious（害羞的、忸怩的）、unconscious（无意识的、昏迷的）、consciousness = 意识（名词）；同义：be aware of
+
+- sb. be conscious that + 句子 某人意识到……
+  - She was conscious that her argument was not convincing enough.（她意识到自己的论据不够有说服力。）
+  - We are conscious that time is running out for the rescue team.（我们意识到留给救援队的时间不多了。）
+  - He suddenly became conscious that he had left the stove on.（他突然意识到自己没关炉子。）
+  - ⚠️ be conscious that + 从句 = 意识到……（that 引导宾语从句）；与 be conscious of 的转换：be conscious of + n./doing ↔ be conscious that + 句子；同义结构：be aware that + 句子；become conscious that = 开始意识到（强调从不察到察觉的转变）
+
+- daily routine 日常事务；每日例行工作
+  - Making coffee and reading the news is part of my daily routine.（煮咖啡、看新闻是我日常事务的一部分。）
+  - The hotel staff follow the same daily routine: cleaning rooms, changing towels, and restocking supplies.（酒店员工遵循同样的日常流程：打扫房间、换毛巾、补充用品。）
+  - A regular daily routine helps children feel safe and secure.（规律的日常作息有助于孩子感到安全。）
+  - ⚠️ routine = 例行公事、常规（名词/形容词）；daily routine = 每天的固定安排；相关：break the routine（打破常规）、as a matter of routine（作为例行公事）、routinely = 例行地、通常（副词）
+
+- dump sth. on sth. 把某物倾倒/堆放在某物上
+  - Trucks dumped tons of soil on the construction site.（卡车把成吨的泥土倾倒在建筑工地上。）
+  - Don't just dump your clothes on the chair—hang them up.（别把衣服往椅子上一堆——挂起来。）
+  - The factory was fined for dumping waste chemicals into the river.（这家工厂因向河里倾倒废弃化学品被罚款。）
+  - ⚠️ dump = 倾倒、丢弃、倾销（动词/名词）；dump A on B = 把A倒在B上；引申义：dump sb.（甩了某人，恋爱分手）、dump work on sb.（把工作推给某人）；相关：garbage dump（垃圾场）、dumping = 倾销（贸易术语：anti-dumping 反倾销）
+
+- be apologetic about/for sth. 为某事感到抱歉；带着歉意
+  - She was deeply apologetic about being late for the third time this week.（她为本周第三次迟到深感抱歉。）
+  - The manager was apologetic for the poor service and offered us a free meal.（经理为糟糕的服务道歉，并请我们免费用餐。）
+  - He wrote an apologetic letter for missing the important meeting.（他为错过重要会议写了一封致歉信。）
+  - ⚠️ apologetic = 道歉的、充满歉意的（形容词）；be apologetic about/for sth. = 为某事致歉（about/for 均可）；词族：apology（道歉，名词：make an apology）、apologize（道歉，动词：apologize to sb. for sth.）；反义：unapologetic（不道歉的、理直气壮的）
+
+- reprimand sb. for (doing) sth. 因（做）某事训斥/斥责某人
+  - The teacher reprimanded the student for cheating on the test.（老师因这名学生考试作弊而训斥了他。）
+  - The officer was reprimanded for failing to follow orders.（这名军官因未服从命令而受到申斥。）
+  - My boss reprimanded me loudly for missing the deadline in front of the whole team.（老板当着全团队的面大声斥责我没赶上截止日期。）
+  - ⚠️ reprimand = 训斥、申斥（正式用语，动词/名词同形，常用于上级对下级、正式场合）；reprimand sb. for (doing) sth. = 因……斥责某人（for 表原因）；语气层级：remind（提醒）< criticize（批评）< reprimand（申斥）< scold（责骂，更口语）
+
+- elaborate plan/design/meal 精心制定的计划/精巧的设计/精心准备的饭菜
+  - The police worked out an elaborate plan to catch the gang.（警方制定了一个周密的计划来抓捕该团伙。）
+  - The cathedral is famous for its elaborate design and beautiful stained glass.（这座大教堂以精巧的设计和美丽的彩色玻璃闻名。）
+  - My grandmother prepared an elaborate meal for the whole family at Spring Festival.（春节时奶奶为全家人准备了一桌精心制作的饭菜。）
+  - ⚠️ elaborate 作形容词 /ɪˈlæbərət/ = 精心制作的、详尽的、复杂的；作动词 /ɪˈlæbəreɪt/（重音同、尾音不同）= 详细阐述：elaborate on the idea（详细说明这个想法）；相关：elaboration = 详细阐述（名词）；反义：simple、plain（简单的）
