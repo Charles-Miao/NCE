@@ -2971,3 +2971,57 @@
   - The cathedral is famous for its elaborate design and beautiful stained glass.（这座大教堂以精巧的设计和美丽的彩色玻璃闻名。）
   - My grandmother prepared an elaborate meal for the whole family at Spring Festival.（春节时奶奶为全家人准备了一桌精心制作的饭菜。）
   - ⚠️ elaborate 作形容词 /ɪˈlæbərət/ = 精心制作的、详尽的、复杂的；作动词 /ɪˈlæbəreɪt/（重音同、尾音不同）= 详细阐述：elaborate on the idea（详细说明这个想法）；相关：elaboration = 详细阐述（名词）；反义：simple、plain（简单的）
+
+- draw attention to sb./sth. 引起对某人/某事的注意；使人们注意到
+  - She wore simple clothes because she didn't want to draw attention to herself.（她穿着朴素，因为不想引起别人的注意。）
+  - The report draws attention to the difficulties faced by homeless people.（这份报告使人们注意到无家可归者面临的困难。）
+  - His strange behavior at the airport drew attention to him.（他在机场的异常举动引起了人们对他的注意。）
+  - ⚠️ draw attention to sb./sth. = 使某人/某事受到注意，to 是介词，后接名词或动名词；相关：draw/catch/attract one's attention（吸引某人的注意）、draw sb.'s attention to sth.（使某人注意某事）；反义：avoid attention（避免引人注目）
+
+- win sb. sth. 为某人赢得某物；使某人获得某物
+  - Her excellent performance won her a scholarship to study abroad.（她出色的表现为她赢得了出国留学的奖学金。）
+  - The new product won the company thousands of new customers.（这款新产品为公司赢得了数千名新客户。）
+  - His courage and honesty won him universal respect.（他的勇气和诚实为他赢得了普遍尊重。）
+  - ⚠️ win sb. sth. 是双宾语结构，相当于 win sth. for sb.；win 的过去式和过去分词均为 won；区分 win sth.（赢得比赛、奖项、尊重）与 beat/defeat sb.（击败某人）；win sb. over = 说服某人、争取某人支持
+
+- add A to B 把 A 加到 B 中；把 A 增添到 B 上
+  - Please add some salt to the soup and taste it again.（请往汤里加点盐，再尝一尝。）
+  - Don't forget to add my name to the invitation list.（别忘了把我的名字加到邀请名单上。）
+  - The new evidence added weight to his argument.（新证据进一步增强了他论点的说服力。）
+  - ⚠️ add A to B = 把A添加到B，to 是介词；add to sth. = 增加、增添（The bad weather added to our difficulties. 恶劣天气增加了我们的困难）；add up to = 总计为、意味着；add up = 加起来、说得通
+
+- up to the time of sth. 直到某事发生时；截至……的时候
+  - Up to the time of his death, he continued working on his last novel.（直到去世时，他仍在继续创作最后一部小说。）
+  - Up to the time of the accident, everything had been going smoothly.（直到事故发生前，一切都进展顺利。）
+  - She had never traveled abroad up to the time of her graduation.（直到毕业时，她还从未出过国。）
+  - ⚠️ up to the time of + 名词 = 截至……时候，常与完成时或过去完成时连用；若接完整句子，可用 up to the time when...；相关：up to now = 直到现在（常与现在完成时连用）、up to then = 直到那时
+
+- go on foot 步行去；走路前往
+  - Since the hotel was only five minutes away, we decided to go on foot.（酒店只有五分钟路程，我们决定步行去。）
+  - It takes about twenty minutes to go to the station on foot.（步行到车站大约需要二十分钟。）
+  - The car broke down on the mountain road, so we had to go on foot.（汽车在山路上抛锚了，我们只好步行。）
+  - ⚠️ on foot = 步行，是固定搭配，不能说 ❌ by foot，也不能加 a/the；go on foot to sp. = walk to sp.；交通方式对比：on foot（步行）、by bus/car/train（乘公交/汽车/火车）
+
+- be caught in 遭遇（雨、雪、风暴等）；被困在（交通堵塞等）
+  - We were caught in a heavy shower on our way home.（我们在回家的路上遭遇了一场大雨。）
+  - Thousands of commuters were caught in the traffic jam this morning.（今天早上数千名通勤者被堵在路上。）
+  - The climbers were caught in a snowstorm and had to wait for rescue.（登山者们遭遇了暴风雪，不得不等待救援。）
+  - ⚠️ catch-caught-caught；be caught in + rain/storm/traffic jam 表示"突然遭遇、被困于"；另一个高频结构：be caught doing sth. = 被发现正在做某事（尤指坏事），如 He was caught cheating in the exam.（他考试作弊被抓。）
+
+- sb. request to do sth. 某人请求做某事
+  - She requested to speak to the manager in private.（她请求私下和经理谈谈。）
+  - The passenger requested to change seats because he was feeling sick.（那位乘客因身体不适请求换座位。）
+  - They requested to be informed of any changes to the schedule.（他们请求如有日程变动就通知他们。）
+  - ⚠️ request 比 ask 更正式；request to do sth. = 请求做某事；request sb. to do sth. = 请求某人做某事；request that sb. (should) do sth. = 要求……（虚拟语气，should 可省略）；request sth. from sb. = 向某人请求某物
+
+- present sb. with sth. 向某人颁发/赠送某物；使某人面临某事
+  - The principal presented the winners with their medals.（校长为获奖者颁发了奖牌。）
+  - She was presented with a lifetime achievement award at the ceremony.（她在典礼上被授予终身成就奖。）
+  - The new report presents us with a clear picture of the problem.（这份新报告让我们清楚地了解了这个问题。）
+  - ⚠️ present sb. with sth. = present sth. to sb.，表示"颁发、赠送、呈现"；被动式 be presented with 还可表示"面临（问题、机会）"；present 作动词读 /prɪˈzent/，作名词或形容词时读 /ˈpreznt/，注意重音差异
+
+- invite sb. to do sth. 邀请某人做某事
+  - They invited me to give a talk at their annual conference.（他们邀请我在年会上做一次演讲。）
+  - She invited us to stay for dinner after the meeting.（会后她邀请我们留下来吃晚饭。）
+  - I was invited to attend the wedding of an old friend.（我受邀参加一位老朋友的婚礼。）
+  - ⚠️ invite sb. to do sth. = 邀请某人做某事；invite sb. to + 地点/活动 = 邀请某人参加……（invite me to the party）；invitation = 邀请、请柬（名词）；inviting = 诱人的、吸引人的（形容词）
