@@ -3025,3 +3025,51 @@
   - She invited us to stay for dinner after the meeting.（会后她邀请我们留下来吃晚饭。）
   - I was invited to attend the wedding of an old friend.（我受邀参加一位老朋友的婚礼。）
   - ⚠️ invite sb. to do sth. = 邀请某人做某事；invite sb. to + 地点/活动 = 邀请某人参加……（invite me to the party）；invitation = 邀请、请柬（名词）；inviting = 诱人的、吸引人的（形容词）
+
+- salvage operation 打捞行动；救援行动
+  - A team of divers began a salvage operation to recover the sunk ship.（一组潜水员开始打捞沉船。）
+  - The salvage operation lasted three weeks before the missing cargo was found.（打捞行动持续了三周，最终找到了失踪的货物。）
+  - After the flood, soldiers joined the salvage operation to rescue trapped families.（洪水过后，士兵们加入救援行动，营救被困的家庭。）
+  - ⚠️ salvage = 打捞、抢救（动词/名词），可指打捞沉船或从灾难中抢救财物；salvage operation 既可以指海上打捞，也可泛指灾后救援行动；相关：salvage a ship（打捞船只）、salvage value（残值）
+
+- a cargo of 一船/一批（货物）
+  - The ship was carrying a cargo of crude oil from the Middle East.（这艘船装载着从中东运来的原油。）
+  - Customs officers discovered a cargo of illegal drugs hidden in the containers.（海关人员发现藏在集装箱里的一批非法毒品。）
+  - The plane delivered a cargo of medical supplies to the disaster area.（飞机向灾区运送了一批医疗物资。）
+  - ⚠️ cargo = （船、飞机等运输的）货物，常用单数；a cargo of + 货物名称 = 一船/飞机的……货物；相关：cargo ship（货船）、cargo plane（货机）；区分 cargo（运输中的货物）与 goods（商品、货物，泛指）、freight（货运或运费）
+
+- piece together 拼凑；拼合；把（线索等）连贯起来
+  - Detectives are trying to piece together what happened on the night of the murder.（侦探们正努力还原谋杀案当晚发生的事情。）
+  - She pieced together the broken vase carefully.（她小心翼翼地把破碎的花瓶拼好。）
+  - From old letters and photographs, the family pieced together the story of their ancestors.（这家人根据旧书信和照片拼凑出祖先的故事。）
+  - ⚠️ piece 作动词 = 拼凑；piece together 既可指物理上拼合碎片，也可指根据信息、线索还原真相；相关：a piece of cake（小菜一碟）、piece by piece（逐块地、逐渐地）
+
+- in a convoy 组成车队；在护航船队中
+  - The aid trucks traveled in a convoy for safety.（救援卡车为安全起见组成车队行驶。）
+  - The ships crossed the dangerous waters in a convoy protected by warships.（这些船在军舰护航下组成船队穿越危险海域。）
+  - Reporters followed the president's car in a convoy of black vehicles.（记者们乘坐一队黑色车辆跟在总统座驾后。）
+  - ⚠️ convoy = 护航队、车队或船队；in a convoy = 编队地、结队而行；travel/drive/sail in convoy 也很常见；相关：under convoy（在护航下）、a convoy of trucks（一队卡车）
+
+- a naval officer 海军军官
+  - Her father served as a naval officer for more than twenty years.（她父亲做了二十多年海军军官。）
+  - A naval officer welcomed the visitors aboard the warship.（一名海军军官在军舰上欢迎来访者。）
+  - The young naval officer was responsible for navigation.（这位年轻的海军军官负责导航。）
+  - ⚠️ naval = 海军的、军舰的（注意与 navel /ˈneɪvl/“肚脐”拼写和发音相近但意思不同）；相关：navy（海军）、naval base（海军基地）、naval battle（海战）；officer = 军官或官员，区别于 soldier（士兵）
+
+- sb. be under the impression that + 句子 某人以为/认为……（常指误解）
+  - I was under the impression that the meeting had been canceled.（我原以为会议已经取消了。）
+  - She was under the impression that he was single, but he had been married for years.（她以为他是单身，可他已经结婚多年了。）
+  - Many customers are under the impression that the more expensive product is always better.（许多顾客认为越贵的产品就一定越好。）
+  - ⚠️ be under the impression that... = 以为、有……的印象，常暗示这种想法后来被证明是错误的；that 引导同位语从句，说明 impression 的内容；类似表达：have the impression that...、be mistaken in thinking that...
+
+- together with 连同；以及；和……一起
+  - The professor, together with his students, is conducting research on AI.（教授正和学生们一起进行人工智能研究。）
+  - Please send the completed form, together with a copy of your passport.（请提交填好的表格，并附上护照复印件。）
+  - These old photos, together with the letters, were found in a wooden box.（这些旧照片和那些书信是在一个木箱里发现的。）
+  - ⚠️ together with = 连同、和……一起，相当于 as well as / along with；连接两个主语时，谓语动词通常与前面的主语保持一致：The teacher, together with two students, **is** coming.（谓语与 The teacher 一致）
+
+- come to light 被揭露；被发现；为人所知
+  - New evidence came to light during the investigation.（调查过程中发现了新的证据。）
+  - The truth about the accident finally came to light after ten years.（十年后，事故的真相终于大白于天下。）
+  - Several hidden problems came to light when we tested the new system.（我们测试新系统时，发现了几个隐藏问题。）
+  - ⚠️ come to light = （秘密、真相、问题等）被发现、曝光，主语通常是被揭示的事物，不用被动语态；相关：bring sth. to light = 揭露、使某事为人所知（主动），如 The investigation brought new facts to light.
