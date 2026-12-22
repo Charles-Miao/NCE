@@ -3073,3 +3073,69 @@
   - The truth about the accident finally came to light after ten years.（十年后，事故的真相终于大白于天下。）
   - Several hidden problems came to light when we tested the new system.（我们测试新系统时，发现了几个隐藏问题。）
   - ⚠️ come to light = （秘密、真相、问题等）被发现、曝光，主语通常是被揭示的事物，不用被动语态；相关：bring sth. to light = 揭露、使某事为人所知（主动），如 The investigation brought new facts to light.
+
+- a prelude to something ……的前奏/序幕；……的预兆
+  - The negotiations are seen as a prelude to a lasting peace agreement.（这些谈判被视为达成持久和平协议的前奏。）
+  - The first heavy snowfall was a prelude to a long, cold winter.（第一场大雪是漫长寒冬的序幕。）
+  - The concert began with a short piano piece as a prelude to the main performance.（音乐会以一首简短的钢琴曲开场，作为主演出的前奏。）
+  - ⚠️ prelude = 前奏、序幕，常与介词 to 搭配：a prelude to sth.；既可指音乐上的前奏曲，也可比喻某事件的开端或前兆；相关：prelude to a crisis（危机的前兆）；反义：finale / conclusion（终曲、结尾）
+
+- unforeseen changes/problems/circumstances 未预料到的变化/问题/情况
+  - Due to unforeseen circumstances, the flight has been delayed.（由于突发情况，航班延误了。）
+  - The project faced several unforeseen problems during the testing stage.（项目在测试阶段遇到了几个未曾预料的问题。）
+  - We should leave some extra time in the schedule for unforeseen changes.（我们应该在日程中留出一些额外时间，以应对意外变化。）
+  - ⚠️ unforeseen = 未预见到的、意料之外的（un- 否定 + foresee 预见 + -en）；常见搭配：unforeseen circumstances/problems/difficulties/changes；相关：foresee = 预见、foreseeable = 可预见的；unexpected 更口语，unforeseen 更正式
+
+- a series of 一系列；一连串
+  - A series of accidents on the highway caused long delays this morning.（高速公路上的一连串事故今早造成了长时间延误。）
+  - The company launched a series of new products last month.（公司上个月推出了一系列新产品。）
+  - She gave a series of lectures on modern Chinese literature.（她做了一系列关于中国现代文学的讲座。）
+  - ⚠️ a series of + 复数名词，作主语时谓语通常用单数，因为强调整体：A series of events **has** changed his life.；series 单复数同形（a series / two series）；类似表达：a sequence of（按顺序的一系列）、a range of（各种各样的一系列）
+
+- be a catastrophe for sb. 对某人来说是一场灾难
+  - Losing his job was a catastrophe for him and his family.（失去工作对他和家人来说是一场灾难。）
+  - The oil spill was a catastrophe for the local fishing industry.（这次石油泄漏对当地渔业是一场灾难。）
+  - For many small shops, the long lockdown was an absolute catastrophe.（对许多小商店来说，长期封控简直是一场灾难。）
+  - ⚠️ catastrophe = 大灾难、大祸，语气比 disaster 更强，常指造成重大损失或痛苦的事件；a catastrophe for sb./sth. = 对某人/某事物是灾难；相关：catastrophic = 灾难性的（catastrophic consequences）、catastrophically = 灾难性地
+
+- in the suburbs / a suburb of a city 在郊区 / 某城市的郊区
+  - They bought a small house in the suburbs and moved there last year.（他们在郊区买了一栋小房子，去年搬了过去。）
+  - She lives in a quiet suburb of London and commutes to the city center every day.（她住在伦敦一个安静的郊区，每天通勤到市中心。）
+  - Many young families prefer the suburbs because houses are larger and quieter.（许多年轻家庭更喜欢郊区，因为房子更大、环境更安静。）
+  - ⚠️ suburb = 郊区、城郊；in the suburbs = 在郊区（泛指，常用复数）；a suburb of + 城市 = ……的郊区；相关：suburban = 郊区的、suburbia = 郊区生活/郊区居民（常含刻板印象意味）；区分 downtown / city center（市中心）
+
+- collide with = run into 与……相撞；撞上……
+  - The truck collided with a bus at the crossing, but fortunately no one was seriously injured.（卡车在十字路口与一辆公交车相撞，但幸运的是无人重伤。）
+  - I ran into a tree while riding my bicycle in the dark.（我在黑暗中骑自行车撞到了一棵树上。）
+  - The two ships collided with each other in thick fog.（两艘船在浓雾中相撞。）
+  - ⚠️ collide with 较正式，run into 更口语，两者都可表示“撞上”；collision = 碰撞（名词：a head-on collision 迎面相撞）；注意 run into sb. 还常表示“偶然遇见某人”，需根据宾语和语境判断：I ran into an old friend yesterday.（我昨天偶遇一位老朋友。）
+
+- get into a panic 陷入恐慌；惊慌起来
+  - The crowd got into a panic when someone shouted that there was a fire.（有人大喊着火时，人群陷入了恐慌。）
+  - Don't get into a panic—we still have plenty of time to solve the problem.（别慌——我们还有足够的时间解决问题。）
+  - She got into a panic when she realized her passport was missing.（发现护照不见了，她顿时慌了起来。）
+  - ⚠️ panic = 恐慌、惊慌；get into a panic 强调“开始惊慌、陷入恐慌”的过程；相关：in a panic（惊慌地/处于恐慌中）、panic about/over sth.（因某事恐慌）；panic 的过去式/过去分词为 panicked，现在分词为 panicking，注意加 k
+
+- draw up alongside （车辆）驶近并停在……旁边；并排停下
+  - A black car drew up alongside us and the driver rolled down his window.（一辆黑色汽车在我们旁边停下，司机摇下了车窗。）
+  - The taxi drew up alongside the entrance, and we got in quickly.（出租车在入口旁停下，我们迅速上了车。）
+  - A police car drew up alongside the truck and signaled it to stop.（一辆警车开到卡车旁停下，示意它停车。）
+  - ⚠️ draw up 在此表示“（车辆）停下”，alongside 表示“在……旁边、与……并排”；完整结构为 draw up alongside sb./sth.；draw up 还有“起草”之意：draw up a contract/plan（起草合同/计划），需根据语境区分
+
+- slide off / slide open 从……滑落 / 滑动打开
+  - The book slid off the desk and landed on the floor.（书从书桌上滑落，掉在地板上。）
+  - The door slid open automatically as we approached.（我们走近时，门自动滑开了。）
+  - He slid off his coat and threw it onto the sofa.（他脱下外套，扔到沙发上。）
+  - ⚠️ slide = 滑动、滑行（过去式/过去分词：slid）；slide off sth. = 从……滑落，也可指迅速脱下衣物；slide open = 滑动打开，open 在此作主语补足语；相关：slide the door open（拉开滑门）、let sth. slide（放任不管）
+
+- stray dogs 流浪狗
+  - Volunteers provide food and medical care for stray dogs in the neighborhood.（志愿者为附近的流浪狗提供食物和医疗帮助。）
+  - A group of stray dogs was sleeping under the bridge.（一群流浪狗正睡在桥下。）
+  - They decided to adopt a stray dog instead of buying a puppy.（他们决定领养一只流浪狗，而不是买小狗。）
+  - ⚠️ stray 作形容词 = 走失的、流浪的：stray dogs/cats；也可作动词 = 走失、偏离：stray from the path（偏离小路/正题）；stray 作名词可指“走失的动物”；相关：homeless animals（无家可归的动物）、adopt a pet（领养宠物）
+
+- There is some confusion about sth. 对某事存在一些混淆/疑问
+  - There is some confusion about the exact time of the meeting.（关于会议的确切时间，大家有些不清楚。）
+  - There is some confusion about which version of the form should be used.（该使用哪个版本的表格，目前有些混淆。）
+  - There is some confusion about the new policy, so the manager will explain it at the meeting.（大家对新政策有些疑问，经理会在会上说明。）
+  - ⚠️ confusion = 困惑、混淆；There is some confusion about/over sth. = 对某事存在疑问或理解不一致；也可用 There is confusion as to whether...（对于是否……存在疑问）；相关：confuse A with B（把A和B混淆）、be confused about sth.（对某事感到困惑）
