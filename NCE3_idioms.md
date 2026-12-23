@@ -3116,7 +3116,7 @@
   - She got into a panic when she realized her passport was missing.（发现护照不见了，她顿时慌了起来。）
   - ⚠️ panic = 恐慌、惊慌；get into a panic 强调“开始惊慌、陷入恐慌”的过程；相关：in a panic（惊慌地/处于恐慌中）、panic about/over sth.（因某事恐慌）；panic 的过去式/过去分词为 panicked，现在分词为 panicking，注意加 k
 
-- draw up alongside （车辆）驶近并停在……旁边；并排停下
+- draw up alongside / drawing up alongside （车辆）驶近并停在……旁边；并排停下
   - A black car drew up alongside us and the driver rolled down his window.（一辆黑色汽车在我们旁边停下，司机摇下了车窗。）
   - The taxi drew up alongside the entrance, and we got in quickly.（出租车在入口旁停下，我们迅速上了车。）
   - A police car drew up alongside the truck and signaled it to stop.（一辆警车开到卡车旁停下，示意它停车。）
@@ -3139,3 +3139,99 @@
   - There is some confusion about which version of the form should be used.（该使用哪个版本的表格，目前有些混淆。）
   - There is some confusion about the new policy, so the manager will explain it at the meeting.（大家对新政策有些疑问，经理会在会上说明。）
   - ⚠️ confusion = 困惑、混淆；There is some confusion about/over sth. = 对某事存在疑问或理解不一致；也可用 There is confusion as to whether...（对于是否……存在疑问）；相关：confuse A with B（把A和B混淆）、be confused about sth.（对某事感到困惑）
+
+- get out of control 失控；失去控制
+  - The bus got out of control on the icy road and crashed into a wall.（公交车在结冰的路面上失控，撞上了一堵墙。）
+  - The situation quickly got out of control when the crowd began throwing bottles.（人群开始扔瓶子后，局势迅速失控。）
+  - Try to calm down before your anger gets out of control.（在愤怒失控之前，尽量冷静下来。）
+  - ⚠️ out of control = 失去控制（介词短语）；get out of control 强调“变得失控”的过程；反义：under control（处于控制之下）、keep/bring sth. under control（控制住某物）；相关：lose control of sth.（失去对……的控制）
+
+- What invariably happens is that + 句子 总会发生的情况是……；事情总是这样发展：……
+  - What invariably happens is that the bus arrives late whenever I'm in a hurry.（事情总是这样：每当我赶时间，公交车就会晚点。）
+  - What invariably happens is that a small delay leads to a chain of further problems.（总会发生的情况是，一个小小的延误会引发一连串后续问题。）
+  - What invariably happens is that everyone agrees at the meeting, but nothing changes afterward.（总是出现这种情况：会上大家都同意，会后却毫无改变。）
+  - ⚠️ invariably = 总是、不变地（= always，语气较正式）；What happens is that... 是名词性从句作主语的强调句型，what 引导主语从句，that 引导表语从句；类似表达：What usually happens is that...（通常发生的是……）
+
+- set up a chain of reactions 引发一系列连锁反应
+  - The accident set up a chain of reactions that blocked traffic for hours.（这起事故引发了一连串连锁反应，导致交通堵塞数小时。）
+  - A single change in temperature can set up a chain of reactions throughout the ecosystem.（温度的一次变化可能在整个生态系统中引发连锁反应。）
+  - The new policy set up a chain of reactions across the housing market.（新政策在整个房地产市场引发了一系列连锁反应。）
+  - ⚠️ chain of reactions = 连锁反应，也常说 chain reaction；set up 在此时表示“引发、形成”，近义表达：set off/trigger a chain reaction；相关：a chain of events（一连串事件）、food chain（食物链）
+
+- keep an eye on sb./sth. 照看；留意；密切关注
+  - Could you keep an eye on my bag while I buy a drink?（我去买饮料时，你能帮我照看一下包吗？）
+  - The doctor asked us to keep an eye on the patient's temperature.（医生让我们留意病人的体温。）
+  - Managers should keep an eye on changes in the market.（经理们应密切关注市场变化。）
+  - ⚠️ keep an eye on = 照看、留意，强调持续关注；eye 用单数，前面有 an；近义表达：watch over、look after、keep a close watch on；相关：keep one's eyes open（保持警惕）、turn a blind eye to（对……视而不见）
+
+- be/speak/talk on the phone 在打电话；通过电话交谈
+  - Sorry, I can't hear you—I'm on the phone.（抱歉，我听不清——我在打电话。）
+  - She was speaking on the phone when I entered the office.（我进办公室时，她正在打电话。）
+  - They talked on the phone for nearly two hours last night.（他们昨晚在电话里聊了将近两个小时。）
+  - ⚠️ on the phone = 在通话中，强调状态；speak/talk on the phone 强调打电话的动作；相关：answer the phone（接电话）、hang up the phone（挂断电话）、phone sb. / call sb.（给某人打电话）
+
+- hang up (on sb.) 挂断电话；（突然）挂断某人的电话
+  - I said goodbye and hung up before he could ask more questions.（我道了别，没等他再问就挂断了电话。）
+  - She was so angry that she hung up on him.（她气得直接挂断了他的电话。）
+  - Don't hang up on me—I haven't finished explaining.（别挂我电话——我还没解释完。）
+  - ⚠️ hang up 单独使用表示“挂断电话”；hang up on sb. 带 on，强调“挂断某人的电话”，常含粗鲁或突然的意味；hang up 还可表示“把……挂起来”：hang up your coat（把外套挂起来）
+
+- attend to sb./sth. 处理；照料；专心处理
+  - I have some urgent business to attend to, so I must leave now.（我有急事要处理，现在必须走。）
+  - Nurses attended to the injured passengers immediately after the accident.（事故发生后，护士立即照料受伤乘客。）
+  - Please attend to the details before submitting the report.（提交报告前，请处理好细节。）
+  - ⚠️ attend to 是较正式的短语，可表示“处理事务、照顾某人、注意某事”；attend a meeting/school 中的 attend 是及物动词，不加 to，表示“参加会议/上学”；相关：attendance = 出席、出席人数，attention = 注意
+
+- reduce sb. to tears 使某人落泪；把某人弄哭
+  - The teacher's harsh words reduced the little girl to tears.（老师严厉的话把小女孩弄哭了。）
+  - He was reduced to tears by the sad ending of the movie.（电影悲伤的结局让他流下了眼泪。）
+  - The frustrating argument reduced her to tears.（令人沮丧的争吵把她气哭了。）
+  - ⚠️ reduce sb. to tears = 使某人落泪，常指因悲伤、委屈或压力；to 是介词，后接名词；reduce 本义“减少、降低”，此处表示“使陷入某种状态”；相关：be reduced to silence（陷入沉默）、reduce costs（降低成本）
+
+- on a big/large/small scale 大/小规模地
+  - The company plans to produce the new product on a large scale next year.（公司计划明年大规模生产这款新产品。）
+  - They started the business on a small scale with only two employees.（他们以仅两名员工的小规模开始创业。）
+  - The phenomenon has been studied on a global scale.（这一现象已在全球范围内被研究。）
+  - ⚠️ scale = 规模、范围；on a large/big scale = 大规模地，on a small scale = 小规模地；on a global/worldwide scale = 在全球范围内；相关：large-scale / small-scale（大规模的/小规模的，作定语：large-scale production）
+
+- rush hour （上下班）交通高峰期
+  - The roads are always crowded during rush hour.（上下班高峰期，道路总是很拥挤。）
+  - I left home early to avoid the morning rush hour.（我提早出门，以避开早高峰。）
+  - It took us two hours to cross the city in the evening rush hour.（晚高峰时，我们花了两个小时才穿过城区。）
+  - ⚠️ rush hour 常用单数，the rush hour 指高峰时段；morning/evening rush hour = 早/晚高峰；介词常用 during/in the rush hour；相关：traffic jam（交通堵塞）、peak time（高峰时间）
+
+- pull up （车辆）停下；使停下；向上拉
+  - A taxi pulled up outside the hotel, and a woman got out.（一辆出租车在酒店外停下，一位女士下了车。）
+  - The driver pulled up at the traffic lights.（司机在红绿灯前停了车。）
+  - He pulled up a chair and sat down beside me.（他拉过一把椅子，在我旁边坐下。）
+  - ⚠️ pull up 多义：① 车辆停下 ② 把椅子等拉过来 ③ 向上拔、拉起；表示“停车”时与 draw up 近义；区分 pull over = 靠边停车，pull out = 驶出、退出，pull away = 开走
+
+- all of a sudden = suddenly 突然；突然间
+  - All of a sudden, the lights went out and the room became completely dark.（突然，灯灭了，房间里一片漆黑。）
+  - All of a sudden, it started to rain heavily.（突然间下起了大雨。）
+  - The change happened all of a sudden, leaving everyone surprised.（变化突然发生，让所有人都很惊讶。）
+  - ⚠️ all of a sudden 是固定短语，相当于 suddenly，在句中常作状语，可放句首并用逗号隔开；注意 a 不能省略，也不能写成 all of sudden；sudden 是形容词，suddenly 是副词
+
+- pile up 堆积；积压；越积越多
+  - Dirty dishes piled up in the sink while we were away.（我们不在时，脏盘子堆在水槽里。）
+  - Work has piled up during my absence, so I'll be busy this week.（我不在期间工作积压了，所以这周会很忙。）
+  - Snow piled up along the sides of the road overnight.（一夜之间，雪堆在了道路两旁。）
+  - ⚠️ pile up 既可指具体物品堆积，也可指工作、问题、债务等抽象事物积压；pile 作名词 = 一堆：a pile of books（一堆书）；相关：a backlog of work（积压的工作）
+
+- get the traffic on the move 使车辆恢复通行；让交通重新流动起来
+  - Police worked quickly to clear the accident and get the traffic on the move again.（警方迅速处理事故，使交通恢复通行。）
+  - The snowplows helped get the traffic on the move after the storm.（扫雪车在暴风雪后帮助恢复了交通。）
+  - It took hours to get the traffic on the move following the closure of the bridge.（大桥封闭后，花了数小时才让车辆重新通行。）
+  - ⚠️ on the move = 在移动中、在进行中；get the traffic on the move = 使车流重新移动，get 在此表示“使进入某种状态”；相关：traffic flow（车流量）、clear the road（清理道路）、be stuck in traffic（堵车）
+
+- sweep up 打扫；清扫；迅速卷起或带走
+  - She swept up the broken glass after the cup fell.（杯子掉落后，她扫起了碎片。）
+  - The cleaner is sweeping up the leaves in the courtyard.（清洁工正在清扫院子里的落叶。）
+  - The huge wave swept up everything on the beach.（巨浪卷走了海滩上的一切。）
+  - ⚠️ sweep 的过去式/过去分词为 swept；sweep up 常指“清扫（垃圾、碎片）”，也可指“迅速卷起、卷走”；sweep the floor = 扫地；相关：sweep away（冲走、清除）、sweep the nation（风靡全国）
+
+- benefit from sth. 从某事中受益
+  - Many employees benefit from the new flexible working policy.（许多员工从新的弹性工作制度中受益。）
+  - Students benefit from reading extensively in and out of class.（学生们从课内外广泛阅读中获益。）
+  - The local economy has benefited greatly from the increase in tourism.（当地经济从旅游业增长中获益良多。）
+  - ⚠️ benefit from/by sth. = 从……中受益，主语通常是受益者；benefit sb./sth. = 使某人/某物受益，主语通常是带来好处的事物；benefit 作名词 = 好处、福利：for the benefit of...（为了……的利益）、be of great benefit to...（对……大有益处）
