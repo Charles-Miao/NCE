@@ -3235,3 +3235,75 @@
   - Students benefit from reading extensively in and out of class.（学生们从课内外广泛阅读中获益。）
   - The local economy has benefited greatly from the increase in tourism.（当地经济从旅游业增长中获益良多。）
   - ⚠️ benefit from/by sth. = 从……中受益，主语通常是受益者；benefit sb./sth. = 使某人/某物受益，主语通常是带来好处的事物；benefit 作名词 = 好处、福利：for the benefit of...（为了……的利益）、be of great benefit to...（对……大有益处）
+
+- antique shop/store/desk/jewelry 古董店/古董书桌/古董珠宝
+  - We found a beautiful old clock in a small antique shop downtown.（我们在市中心一家小古董店里发现了一座漂亮的旧钟。）
+  - The antique desk in my grandfather's study is over a hundred years old.（祖父书房里那张古董书桌已有一百多年历史。）
+  - She inherits a collection of antique jewelry from her grandmother.（她继承了祖母收藏的一批古董珠宝。）
+  - ⚠️ antique 作形容词 = 古董的、古老而有价值的；作名词 = 古董、文物；区分 antique（有年代、有收藏价值，通常百年以上）vs ancient（古代的、古老的，如 ancient Rome）vs old（普通意义上的旧）
+
+- hold/have a fascination for sb./sth. 对某人/某物有强烈吸引力；使……着迷
+  - Old maps have always held a fascination for me.（旧地图一直让我着迷。）
+  - The mysterious island held a strange fascination for the young writer.（这座神秘的岛屿对这位年轻作家有一种奇异的吸引力。）
+  - Space exploration has a fascination for people of all ages.（太空探索对各个年龄段的人都有吸引力。）
+  - ⚠️ fascination = 迷恋、强烈的吸引力；have/hold a fascination for sb. = 对某人有吸引力（注意 for 引出被吸引的人，方向与中文相反）；相关：fascinate（使着迷，动词）、fascinated（入迷的，修饰人）、fascinating（迷人的，修饰事物）
+
+- forbidding place/look 令人生畏的地方/冷峻的神情
+  - The old castle on the cliff looked dark and forbidding.（悬崖上的古堡看起来阴森可怖。）
+  - Her forbidding expression made the children afraid to approach her.（她冷峻的表情让孩子们不敢靠近。）
+  - Despite its forbidding exterior, the cave was warm and safe inside.（尽管外表令人生畏，洞穴里面却温暖安全。）
+  - ⚠️ forbidding = 冷峻的、令人生畏的、难以接近的（forbid + -ing 转化为形容词）；近义：frightening、threatening、uninviting；反义：welcoming、inviting、friendly；注意与 forbidden（被禁止的，如 forbidden city 紫禁城）区分
+
+- muster (up) the courage/confidence to do sth. 鼓起勇气/信心做某事
+  - She mustered up the courage to ask her boss for a raise.（她鼓起勇气向老板提出加薪。）
+  - It took him a week to muster enough confidence to speak in public.（他花了一周时间才鼓起足够的信心在公众面前讲话。）
+  - The soldiers mustered all their strength for the final attack.（士兵们集中全部力量发起最后的进攻。）
+  - ⚠️ muster = 鼓起（勇气）、召集（人员/力量）；muster up 强调“好不容易积聚起来”；近义表达：summon up the courage、pluck up the courage、gather one's strength；muster 本义为“集合（军队）”
+
+- in the labyrinth of sth. 在……的迷宫中；在错综复杂的……里
+  - The tourists got lost in the labyrinth of narrow streets in the old town.（游客们在老城区迷宫般的狭窄街道中迷了路。）
+  - Many readers find themselves lost in the labyrinth of the novel's plot.（许多读者发现自己迷失在小说错综复杂的情节里。）
+  - Small shops are hidden deep in the labyrinth of the old market.（小店隐藏在旧市场迷宫般的巷道深处。）
+  - ⚠️ labyrinth = 迷宫（比 maze 更书面，常含复杂、曲折、难以脱困的比喻义）；in the labyrinth of + 抽象事物（rules、details、bureaucracy）= 在……的纷繁复杂中；源自希腊神话中牛头怪 Minotaur 的迷宫 Labyrinth
+
+- junk mail 垃圾邮件；未经请求的广告邮件
+  - My mailbox is full of junk mail every morning.（我的邮箱每天早晨都塞满垃圾广告邮件。）
+  - I mark unwanted messages as junk mail so the filter can block them.（我把不需要的邮件标记为垃圾邮件，以便过滤器拦截。）
+  - Instead of sending printed junk mail, the company now uses online ads.（这家公司现在改用网络广告，不再邮寄纸质垃圾广告。）
+  - ⚠️ junk = 废旧杂物、破烂；junk mail 指邮寄或电子的垃圾广告，不可数；junk food = 垃圾食品；junk 还可作动词“丢弃”；相关：spam（电子垃圾邮件，特指网络）、trash/rubbish（垃圾）
+
+- be littered with something 散落着；到处都是（杂物等）；充满（糟糕事物）
+  - The beach was littered with plastic bottles after the holiday weekend.（假期周末过后，海滩上散落着塑料瓶。）
+  - His essay is littered with spelling mistakes.（他的文章里到处是拼写错误。）
+  - The path through the forest was littered with fallen leaves.（穿过森林的小路上落满了树叶。）
+  - ⚠️ litter 本义为“乱扔的废弃物”；be littered with 既可指物理上散落着垃圾/物品，也可抽象指文章、历史等“充斥着”错误、失败等；litter 作动词 = 乱扔垃圾：Don't litter in the park.（勿在公园乱扔垃圾。）
+
+- sb. cherish the hope that + 句子 某人抱有……的希望；怀着……的愿望
+  - She cherished the hope that her missing cat would one day return home.（她抱着失踪的猫总有一天会回家的希望。）
+  - The young athlete cherishes the hope of winning an Olympic medal.（这位年轻运动员怀揣赢得奥运奖牌的希望。）
+  - They cherished the hope that the two countries would finally make peace.（他们怀着两国最终实现和平的愿望。）
+  - ⚠️ cherish = 珍惜、怀有（希望、感情、记忆），语气深情而持久；cherish the hope that... 中 that 引导同位语从句；也可接 of doing：cherish the hope of doing sth.；近义：harbor the hope that...（心怀希望，有时含“暗藏”意味）
+
+- The mere fact (that + 句子) + 谓语 ……这一事实本身就……
+  - The mere fact that he apologized shows that he knows he was wrong.（他道歉这一事实本身就表明他知道自己错了。）
+  - The mere fact of being invited made her feel welcome.（仅仅是受到邀请这件事就让她觉得自己受欢迎。）
+  - The mere fact that the product is cheap does not mean it is good value.（产品便宜这一事实本身并不意味着它性价比高。）
+  - ⚠️ mere = 仅仅的、只不过的（形容词，放在名词前，无比较级）；the mere fact that... = ……这一事实本身，that 引导同位语从句；常用于强调“仅凭这一点就足以说明问题”；merely = 仅仅、只不过（副词，= only）
+
+- prise something open 把某物撬开/撬开
+  - The firefighter prised the door open with an iron bar.（消防员用铁棍把门撬开。）
+  - He prised open the lid of the old wooden box.（他撬开了旧木箱的盖子。）
+  - The thieves prised the window open and entered the house.（小偷撬开窗户进入了房子。）
+  - ⚠️ prise（英式）= 撬、撬动；美式写作 prize；prise sth. open = 把……撬开（open 作宾语补足语）；常搭工具：prise sth. open with a knife/bar；注意 prize 作名词是“奖品”，作动词表“珍视”，与“撬开”义同形需靠语境区分
+
+- carve A from/out of B 用 B 雕刻出 A
+  - The craftsman carved a beautiful figure from a single piece of wood.（工匠用一整块木头雕出了一尊精美的人像。）
+  - She carved a swan out of the block of ice.（她用那块冰雕出了一只天鹅。）
+  - The statue was carved out of white marble.（这座雕像是用白色大理石雕成的。）
+  - ⚠️ carve = 雕刻；carve A from/out of B = 从材料B中雕出成品A，from/out of 引出原材料；相关：carve one's name on sth.（把名字刻在……上）、a carved wooden chair（雕花木椅）、carving = 雕刻品、雕刻术
+
+- A be carved from/out of B A 由 B 雕刻而成（被动式）
+  - The entire temple was carved out of the rock by hand.（整座寺庙是由人工从岩石中凿刻而成的。）
+  - These small figures are carved from olive wood.（这些小人像是用橄榄木雕刻的。）
+  - The chess pieces were carved out of ivory hundreds of years ago.（这些棋子是数百年前用象牙雕成的。）
+  - ⚠️ 上一条 carve A from B 的被动结构，强调成品和材料；主动句：Someone carved A from B → 被动句：A was carved from B；注意 be made of（看得出原料）/ be made from（原料已变性）的区分，但 carve 句型中 from/out of 是固定搭配，不套用 made of 规则
