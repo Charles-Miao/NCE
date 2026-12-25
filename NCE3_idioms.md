@@ -3307,3 +3307,63 @@
   - These small figures are carved from olive wood.（这些小人像是用橄榄木雕刻的。）
   - The chess pieces were carved out of ivory hundreds of years ago.（这些棋子是数百年前用象牙雕成的。）
   - ⚠️ 上一条 carve A from B 的被动结构，强调成品和材料；主动句：Someone carved A from B → 被动句：A was carved from B；注意 be made of（看得出原料）/ be made from（原料已变性）的区分，但 carve 句型中 from/out of 是固定搭配，不套用 made of 规则
+
+- There is always hope that + 句子 永远有……的希望；总还存在……的可能
+  - Don't give up—there is always hope that the situation will improve.（别放弃——情况总会有好转的希望。）
+  - Even after the team lost three games, there was always hope that they could reach the final.（即使球队输了三场，仍有进入决赛的希望。）
+  - There is always hope that missing cultural relics will one day be returned.（流失的文物总有一天会被归还，这始终是一种希望。）
+  - ⚠️ There is hope that... 中 that 引导同位语从句，解释 hope 的具体内容；always 放在 be 动词之后；相关：Where there is life, there is hope.（留得青山在，不怕没柴烧——谚语）；对比上一条 cherish the hope that（人作主语，主动怀有希望）
+
+- by chance 偶然；碰巧
+  - I found this little café by chance while walking around the old town.（我在老城区散步时偶然发现了这家小咖啡馆。）
+  - By chance, we were on the same flight to Shanghai.（碰巧我们乘坐同一班去上海的飞机。）
+  - The scientist made the important discovery almost by chance.（这位科学家几乎是出于偶然才有了这一重大发现。）
+  - ⚠️ by chance = 偶然地、意外地（作状语，= by accident）；反义：on purpose、by design（故意地）；chance 相关：take a chance（冒险、碰运气）、chance to do sth.（碰巧做某事）、The chances are that...（很可能……）
+
+- above all 最重要的是；尤其是
+  - Above all, stay calm and follow the safety instructions.（最重要的是保持冷静，遵守安全指引。）
+  - The job requires patience, experience, and, above all, a sense of responsibility.（这份工作需要耐心、经验，尤其是责任心。）
+  - She valued honesty above all else in a friend.（在朋友身上，她最看重诚实。）
+  - ⚠️ above all 用于强调最重要的一点，常作插入语；区分：first of all（首先，表顺序）、after all（毕竟、终究）、in all（总共）、all in all（总而言之）
+
+- be bent on doing sth. 一心想做某事；决心做某事（常含固执或贬义）
+  - The young man is bent on becoming a successful entrepreneur.（这个年轻人一心想成为成功的企业家。）
+  - She was bent on proving that her theory was correct.（她下定决心要证明自己的理论是对的。）
+  - He's bent on revenge and refuses to listen to reason.（他一心复仇，拒绝听从劝告。）
+  - ⚠️ bent 是 bend（弯曲）的过去分词，此处引申为“下定决心的”；be bent on (doing) sth. 强调固执、全身心投入，有时带贬义；近义：be determined to do、be set on doing；相关：bend down（弯腰）、follow sth. to the bend（沿着弯道）
+
+- described to sb. what/how... + 宾语从句 向某人描述……什么/如何……
+  - The witness described to the police what she had seen that night.（目击者向警方描述了她那晚看到的情形。）
+  - He described to us how the ancient machine worked.（他向我们描述了这台古老机器是如何运转的。）
+  - The guide described to the tourists what life was like in the castle 500 years ago.（导游向游客描述了500年前城堡里的生活是什么样子。）
+  - ⚠️ 结构为 describe to sb. + 疑问词引导的宾语从句（what/how/when/where）；因宾语较长，常把 to sb. 提前到 describe 与从句之间，形成 describe to sb. what... 的语序；简单宾语时则用 describe sth. to sb.（见下条）；另见前文 describe A as B（把A描述为B）
+
+- describe sth. to sb. 向某人描述某事/某物
+  - Can you describe the missing bag to the police officer?（你能向警官描述一下丢失的包吗？）
+  - She described her hometown to her foreign friends in great detail.（她向外国朋友非常详细地描述了自己的家乡。）
+  - The product is exactly as described to me on the phone.（这款产品和电话里向我描述的完全一样。）
+  - ⚠️ describe 后接事物作直接宾语，人作 to 的宾语：describe sth. to sb.（不能说 ❌ describe sb. sth.）；名词 description：give a description of...（描述……）、beyond description（无法形容）
+
+- pick up 捡起；（开车）接人；学会；接收（信号）；好转
+  - Please pick up the books on the floor and put them on the shelf.（请把地上的书捡起来放到书架上。）
+  - I'll pick you up at the station at six.（我六点开车到车站接你。）
+  - She picked up French quickly while living in Paris.（她在巴黎生活期间很快学会了法语。）
+  - ⚠️ pick up 是高频多义短语：① 捡起、拿起 ② 开车接人 ③ 偶然学会（语言/技能） ④ 接收（广播/信号） ⑤（经济、健康）好转 ⑥ 逮捕（见前文 be picked up by 条目）；代词作宾语时放中间：pick it up（不能说 ❌ pick up it）
+
+- sb. can't/couldn't be bothered to do sth. 某人懒得做某事；不愿费心做某事
+  - I can't be bothered to cook tonight—let's order takeout.（我今晚懒得做饭——咱们点外卖吧。）
+  - He couldn't be bothered to reply to most of the emails.（他懒得回复大部分邮件。）
+  - She can't be bothered with fashion; she just wears whatever is comfortable.（她懒得讲究穿搭，怎么舒服怎么穿。）
+  - ⚠️ bother = 费心、麻烦；can't be bothered to do = 嫌麻烦而不做，口语常用；也可接 with sth.：can't be bothered with the paperwork（懒得处理文书）；注意时态：现在用 can't，讲述过去用 couldn't
+
+- beg sb. to do sth. 恳求/乞求某人做某事
+  - The little boy begged his mother to let him keep the puppy.（小男孩恳求妈妈让他留下那只小狗。）
+  - She begged him not to leave, but he walked out the door.（她恳求他不要走，但他还是走出了门。）
+  - The homeless man begged passers-by for money.（流浪汉向路人乞讨钱。）
+  - ⚠️ beg 的结构：beg sb. to do sth.（恳求某人做）、beg sb. not to do（恳求不要做）、beg (sb.) for sth.（为某物乞讨/恳求）；beg 的过去式双写 g：begged；相关：beggar = 乞丐；I beg your pardon? = 请再说一遍/请原谅（礼貌用语）
+
+- at the bottom of... 在……的底部；在……的最末
+  - The keys are at the bottom of my bag, under all the books.（钥匙在我包的最底部，压在所有书下面。）
+  - Please sign your name at the bottom of the page.（请在页面底部签名。）
+  - There is a small village at the bottom of the valley.（山谷底部有一个小村庄。）
+  - ⚠️ bottom = 底部、最低处；at the bottom of the sea（在海底）、at the bottom of the list（在名单末尾）；反义：at the top of（在……顶部）；引申：the bottom line = 底线、最终结果；from the bottom of one's heart = 由衷地
