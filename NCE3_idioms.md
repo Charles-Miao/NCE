@@ -3367,3 +3367,87 @@
   - Please sign your name at the bottom of the page.（请在页面底部签名。）
   - There is a small village at the bottom of the valley.（山谷底部有一个小村庄。）
   - ⚠️ bottom = 底部、最低处；at the bottom of the sea（在海底）、at the bottom of the list（在名单末尾）；反义：at the top of（在……顶部）；引申：the bottom line = 底线、最终结果；from the bottom of one's heart = 由衷地
+
+- justice has been done/served 正义得到了伸张；公道得以实现
+  - After the killer was found guilty, the victims' families felt that justice had been done.（凶手被判有罪后，受害者家属感到正义得到了伸张。）
+  - The court's decision shows that justice has been served.（法院的判决表明公道得到了实现。）
+  - People celebrated outside the courtroom, believing that justice had finally been done.（人们在法庭外庆祝，认为正义终于到来。）
+  - ⚠️ justice = 正义、司法；do justice 表示“公正对待、伸张正义”，serve justice 表示“实现司法公正”；常用被动：justice has been done/served；相关：bring sb. to justice（将某人绳之以法）、a miscarriage of justice（司法不公、冤案）
+
+- court of law; courts of law 法庭；法院（正式用语）
+  - The evidence must be presented in a court of law.（证据必须在法庭上出示。）
+  - No one is above the law, and everyone has the right to be heard in courts of law.（没有人凌驾于法律之上，人人都有权在法庭上陈述。）
+  - The case will be decided by a court of law rather than by public opinion.（此案将由法庭而非舆论裁决。）
+  - ⚠️ court of law = 法院、法庭，比单独的 court 更正式，强调法律审判场所；复数 courts of law；相关：go to court（打官司）、take sb. to court（起诉某人）、out of court（庭外和解）、courtroom（法庭审判室）
+
+- prove sb's innocence 证明某人无罪/清白
+  - New DNA evidence helped prove the man's innocence after ten years in prison.（新的 DNA 证据帮助证明了这名男子的清白，此时他已入狱十年。）
+  - Her lawyer worked hard to prove her innocence.（她的律师努力证明她是无辜的。）
+  - The video proved his innocence and the charges were dropped.（录像证明了他的清白，指控被撤销。）
+  - ⚠️ innocence = 无罪、天真（innocent 的名词形式）；prove sb.'s innocence = 证明某人无罪；反义：prove sb.'s guilt（证明某人有罪）；相关：innocent（无辜的，形容词；be innocent of a crime 无罪）、guilty（有罪的，be guilty of）
+
+- undertake a task/a project/research/a study/a journey 承担任务/项目/研究/学习/旅行
+  - The team undertook the difficult task of rebuilding the bridge.（团队承担了重建大桥的艰巨任务。）
+  - She undertook extensive research before writing her book.（她在写书前进行了广泛的研究。）
+  - The explorers undertook a long journey across the desert.（探险家们进行了一次穿越沙漠的漫长旅行。）
+  - ⚠️ undertake = 承担、着手做（正式用语，过去式 undertook，过去分词 undertaken）；常搭配 task、project、research、study、journey、responsibility；名词 undertaking = 任务、事业、承诺；区别 take（普通“做/拿”），undertake 更强调正式承担责任
+
+- arduous task of doing sth. / arduous journey 做某事的艰巨任务 / 艰难的旅程
+  - The arduous task of cleaning up the river took hundreds of volunteers months.（清理河流的艰巨任务耗费了数百名志愿者数月时间。）
+  - The refugees began an arduous journey across the mountains.（难民们开始了穿越山脉的艰难旅程。）
+  - Writing a dictionary is an arduous task requiring great patience.（编写词典是一项需要极大耐心的艰巨工作。）
+  - ⚠️ arduous = 艰巨的、艰难的（比 difficult 更正式，强调长期耗费体力或精力）；arduous task of doing sth. 中 of 后接动名词说明任务内容；近义：demanding、strenuous、laborious；名词 arduousness
+
+- go through/embark on/begin an arduous journey 经历/开始一段艰难旅程
+  - The soldiers went through an arduous journey through the snow-covered mountains.（士兵们经历了穿越雪山的艰难旅程。）
+  - At the age of twenty, she embarked on an arduous journey to become a doctor.（二十岁时，她踏上了成为医生的艰难历程。）
+  - The family began the arduous journey of rebuilding their life after the fire.（火灾后，这家人开始了重建生活的艰难历程。）
+  - ⚠️ go through = 经历（困难）；embark on = 登上（船）、开始（事业/旅程，更书面）；begin 最普通；这里 journey 既可指实际旅行，也可比喻人生/工作的长期历程；embark on 常搭 journey、career、project、adventure
+
+- understand + abstract concept 理解抽象概念
+  - Young children may find it hard to understand abstract concepts such as freedom or justice.（幼儿可能很难理解自由或正义这类抽象概念。）
+  - Good teachers use simple examples to help students understand complex abstract ideas.（好老师用简单的例子帮助学生理解复杂的抽象概念。）
+  - The course helps readers understand the abstract concept of time in physics.（这门课帮助读者理解物理学中“时间”这一抽象概念。）
+  - ⚠️ abstract = 抽象的（反义 concrete 具体的）；concept = 概念；understand 后可直接接名词、代词或从句，不接动名词复合结构以外的形式；相关：abstract thinking（抽象思维）、an abstract noun（抽象名词，如 happiness、beauty）
+
+- interference in sth. 干涉/干预某事
+  - The government's interference in the market caused widespread criticism.（政府对市场的干预引发了广泛批评。）
+  - She resented her parents' interference in her marriage.（她反感父母干涉她的婚姻。）
+  - The committee stressed that there should be no interference in the investigation.（委员会强调调查不应受到任何干涉。）
+  - ⚠️ interference = 干涉、介入（不可数名词）；interference in sth. = 对某事的干涉（in 引出被干预的事情）；相关：interfere in sth.（干预他人之事：interfere in internal affairs 干涉内政）、interfere with sth.（妨碍、干扰：interfere with the signal 干扰信号）
+
+- Sorry for the interference, ... 抱歉打扰/打断一下，……
+  - Sorry for the interference, but there is an urgent phone call for you.（抱歉打断一下，有您的紧急电话。）
+  - Sorry for the interference, everyone—we have a small technical problem.（各位，抱歉打扰——我们遇到了一个小技术问题。）
+  - "Sorry for the interference," he said as he walked into the room.（他走进房间时说：“抱歉打扰了。”）
+  - ⚠️ 口语中用于礼貌地打断、介入或因干扰而道歉；interference 在此处指“打扰、介入”，比 interrupting 更正式；更常用的口语表达：Sorry to interrupt (you). / Excuse the interruption.
+
+- I hope you don't mind the interference, but... 希望您不介意我的打扰，不过……
+  - I hope you don't mind the interference, but your car is blocking the entrance.（希望您不介意我来提醒，您的车挡住入口了。）
+  - I hope you don't mind the interference, but someone is asking for you at the front desk.（希望您不介意打扰，前台有人找您。）
+  - I hope you don't mind my interference, but I couldn't help overhearing your conversation.（希望您不介意我插嘴，我碰巧听到了你们的谈话。）
+  - ⚠️ 礼貌插入语，用于提出纠正、提醒或不同意见前；mind 后可接名词（the interference）或动名词（my interfering / me interrupting）；更自然的说法：I hope you don't mind me saying this, but...（希望你不介意我这么说）
+
+- of sb's/sth's own accord 自愿地；主动地；自动地
+  - He apologized of his own accord before anyone asked him to.（没人要求，他就主动道了歉。）
+  - The door opened of its own accord in the strong wind.（门在大风中自动开了。）
+  - She offered to help of her own accord.（她主动提出帮忙。）
+  - ⚠️ accord = 自愿、一致；of one's own accord = without being asked or forced（未经要求或强迫而自愿）；同义：voluntarily、willingly、on one's own initiative；注意与 in accord with（与……一致）、of one's own free will（出于自愿）区分
+
+- on the premises of a. 在 a 的场所/建筑物内
+  - Smoking is strictly forbidden on the premises of the hospital.（医院场所内严禁吸烟。）
+  - The company has a restaurant on the premises of its headquarters.（公司总部内设有一家餐厅。）
+  - No photos are allowed on the premises of the museum.（博物馆馆内禁止拍照。）
+  - ⚠️ premises（复数形式）= 经营场所、房屋及地基；on the premises = 在场所内（法律/正式用语）；反义：off the premises（在场所外）；注意 premise 单数还可表示“前提、假设”（the premise of the argument 论点的前提），两义需区分
+
+- convert A to/into B 把 A 转变/改造成 B
+  - They converted the old factory into a modern art gallery.（他们把旧工厂改造成了一座现代美术馆。）
+  - The sofa can be converted into a bed.（这张沙发可以改作床用。）
+  - You can convert the file to PDF format using this software.（你可以用这个软件把文件转换成 PDF 格式。）
+  - ⚠️ convert = 转变、转换（形式、用途、信仰等）；convert A into/to B；相关：conversion = 转换、改造（名词）、convertible = 可转换的、敞篷车；区分 transform（彻底改变形态/性质）、change（普通“改变”）
+
+- emerge from 从……中出现/出来；从……中摆脱出来
+  - The sun emerged from behind the clouds after the rain.（雨后，太阳从云层后露了出来。）
+  - The survivors emerged from the ruins after being trapped for three days.（幸存者被困三天后从废墟中获救。）
+  - The company emerged from the crisis stronger than before.（公司从危机中走出来，比以前更强大。）
+  - ⚠️ emerge = 出现、浮现（不及物动词，不接宾语，常与 from 搭配）；抽象用法表示“（事实、问题）显露”或“摆脱（困境）”；相关：emergence = 出现、兴起（名词）、emergency = 紧急情况（突然出现的状况）、emerging markets（新兴市场）
