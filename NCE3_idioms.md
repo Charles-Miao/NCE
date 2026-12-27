@@ -3451,3 +3451,81 @@
   - The survivors emerged from the ruins after being trapped for three days.（幸存者被困三天后从废墟中获救。）
   - The company emerged from the crisis stronger than before.（公司从危机中走出来，比以前更强大。）
   - ⚠️ emerge = 出现、浮现（不及物动词，不接宾语，常与 from 搭配）；抽象用法表示“（事实、问题）显露”或“摆脱（困境）”；相关：emergence = 出现、兴起（名词）、emergency = 紧急情况（突然出现的状况）、emerging markets（新兴市场）
+
+- beyond doubt 毫无疑问；毋庸置疑
+  - Her guilt was proved beyond doubt by the security video.（监控录像确凿无疑地证明了她有罪。）
+  - Beyond doubt, education is the most effective way to reduce poverty.（毫无疑问，教育是减少贫困最有效的途径。）
+  - The result is beyond doubt—our team won by a clear margin.（结果毋庸置疑——我们队以明显优势获胜。）
+  - ⚠️ beyond doubt = 毫无疑问（作表语或状语，语气比 without doubt 更强，常指证据充分、无可争辩）；类似：beyond question（毫无问题）、without a doubt；doubt 相关句型见前文 There is no doubt that...
+
+- make mistakes 犯错误；出错
+  - Everyone makes mistakes when they are learning something new.（每个人学新东西时都会犯错。）
+  - The accountant made several mistakes in the financial report.（会计在财务报告中出了几个错。）
+  - Don't be afraid to make mistakes—they are part of learning.（不要害怕犯错——错误是学习的一部分。）
+  - ⚠️ mistake 作可数名词 = 错误；make a mistake / make mistakes（动词固定用 make，不说 ❌ do a mistake）；相关：by mistake（错误地、无意中）、mistake A for B（把A误认为B）、mistaken（错误的，形容词）
+
+- There are rare instances when... 很少有……的情况；在极少数情况下……
+  - There are rare instances when the system fails completely.（系统完全瘫痪的情况很少见。）
+  - There are rare instances when a patient recovers without any treatment.（病人不经任何治疗就康复的情况极为罕见。）
+  - There are rare instances when the two countries agree on this issue.（两国在这个问题上达成一致的情况很少。）
+  - ⚠️ instance = 例子、情况（= case/example）；rare instances when... 中 when 引导定语从句修饰 instances（when = in which）；近义句型：It is rare that...、Rarely does...（否定词置首需部分倒装）；for instance = 例如（见前文）
+
+- cease to do sth. 停止做某事；不再做某事
+  - The company ceased to produce this model last year.（公司去年停止生产这款型号。）
+  - The old law ceased to have any effect after the new one was passed.（新法通过后，旧法不再有效。）
+  - The rain ceased to fall by midnight.（午夜时分雨停了。）
+  - ⚠️ cease = 停止（比 stop 更正式，常用于书面语、法律或正式通知）；cease to do 强调“不再做（长期/状态性的事）”；cease doing 也可，常指停止正在进行的动作；相关：without cease（不停地）、ceasefire（停火）
+
+- be independent of 独立于……；不受……支配/影响
+  - The research center is independent of any commercial company.（该研究中心独立于任何商业公司。）
+  - Children become more independent of their parents as they grow older.（随着年龄增长，孩子越来越不依赖父母。）
+  - The two experiments produced the same result, independent of each other.（两个实验互不依赖，却得出了相同结果。）
+  - ⚠️ independent = 独立的；be independent of sth./sb. = 不依赖、不受……控制（介词用 of，不用 from）；反义：be dependent on（依赖于）；名词 independence：gain independence（获得独立）；注意 distinction：independently of = 独立于……地（副词短语）
+
+- in part 在某种程度上；部分地
+  - His success was due in part to the support of his team.（他的成功部分归功于团队的支持。）
+  - The delay was caused in part by the heavy snow.（延误在一定程度上是由大雪造成的。）
+  - The article is based in part on interviews with local residents.（这篇文章部分基于对当地居民的采访。）
+  - ⚠️ in part = to some degree / partly（部分地，常用于解释原因或说明来源）；反义短语：in full（全部地）；相关：partly（部分地，更口语）、to some extent（在某种程度上）、for the most part（在很大程度上、通常）
+
+- run to tell sb. 跑去告诉某人
+  - When she saw the result, she ran to tell her mother.（看到结果后，她跑着去告诉妈妈。）
+  - The boy ran to tell the teacher that there was a fire in the playground.（男孩跑去告诉老师操场上着火了。）
+  - I can't wait to run and tell him the good news.（我迫不及待要跑去告诉他这个好消息。）
+  - ⚠️ run to do sth. = 跑去做某事（不定式表目的）；tell sb. sth. / tell sth. to sb.；类似结构：rush to do（赶去做）、hurry to do（匆忙去做）；注意 run 的过去式 ran、过去分词 run
+
+- ring up 给……打电话；把（款项）记入收银机
+  - I'll ring you up this evening to discuss the plan.（我今晚给你打电话讨论计划。）
+  - She rang up the restaurant to book a table for four.（她打电话给餐厅订了一张四人桌。）
+  - The cashier rang up the items and gave me the total.（收银员把商品扫入收银机，告诉我总价。）
+  - ⚠️ ring up 英式口语中表示“打电话给某人”（= call up）；代词作宾语放中间：ring me up；另一义为收银机“记录金额”；ring 的过去式 rang、过去分词 rung；相关：ring off（挂断电话）、give sb. a ring（给某人打电话，英式）
+
+- tap at sth. 轻敲/轻叩某物
+  - Someone is tapping at the window.（有人在轻轻敲窗户。）
+  - She tapped at the door before entering the office.（进办公室前她轻轻敲了敲门。）
+  - Raindrops tapped at the roof all night.（雨点整夜轻敲着屋顶。）
+  - ⚠️ tap = 轻叩、轻拍（动词/名词），强调连续或轻柔的敲击；tap at/on sth.；区分 knock at/on（用力敲，如敲门）、tap sb. on the shoulder（拍某人的肩膀）；tap 作名词还可指“水龙头”（英式 = faucet）
+
+- listen for... 留心听（某种声音）；竖起耳朵等着听
+  - We listened for the sound of the doorbell in the quiet house.（在安静的房子里，我们留心听着门铃声。）
+  - The guard listened for any unusual noise outside.（警卫留心倾听外面任何不寻常的声响。）
+  - She listened carefully for her name to be called.（她仔细听着有没有人叫她的名字。）
+  - ⚠️ listen for 强调“为听到某个特定声音而集中注意力、等待”；区分 listen to（听……的内容：listen to music）；类似：watch for（留意等待出现）、look out for（留心提防）
+
+- be unable to do sth. 不能/无法做某事
+  - I'm unable to attend the meeting because of a prior appointment.（由于已有安排，我无法参加会议。）
+  - The child was unable to reach the shelf.（那个孩子够不到架子。）
+  - The system is unable to process such a large file.（系统无法处理这么大的文件。）
+  - ⚠️ unable = 不能的（形容词，只作表语或接不定式，不置于名词前）；be unable to do = can't/couldn't do，更正式；名词 inability（无能、无力）；反义：be able to do；注意 ❌ unable doing 是错误结构，必须接 to do
+
+- break into 闯入；强行进入；突然开始（某种行为）
+  - Thieves broke into the office and stole several laptops.（小偷闯入办公室，偷走了几台笔记本电脑。）
+  - The fire broke out at midnight, and the family had to break into the neighbor's house for help.（大火午夜燃起，这家人只好破门进入邻居家求助。）
+  - On hearing the joke, the children broke into laughter.（听到笑话，孩子们突然大笑起来。）
+  - ⚠️ break into 多义：① 破门而入（break-broke-broken）② 突然……起来：break into laughter/tears/a run（突然笑/哭/跑起来）③ 成为（行业）新人：break into the film industry；相关：break out（战争/火灾爆发）、break down（出故障、崩溃）
+
+- be handed over to 被移交给……；被交给（某人负责）
+  - The suspect was handed over to the police by the security guards.（嫌疑人被保安移交给了警方。）
+  - The old manager handed over the project to her successor last week.（老经理上周把项目移交给了继任者。）
+  - Power will be handed over to the new government after the election.（选举后权力将移交给新政府。）
+  - ⚠️ hand over = 移交、交出（权力、责任、物品、人员）；hand A over to B = 把A交给B，常用被动 be handed over to；相关：hand in（上交作业/报告）、hand out（分发）、take over（接管，反义动作）
