@@ -687,3 +687,89 @@ whether...or... 引导让步状语从句，表示"无论……还是……"，�
 | 例句 | My car is older than yours. | My elder brother lives in Beijing. |
 
 > ⚠️ 记忆口诀：**比较用 older than，排行用 elder/eldest；东西新旧只能用 older/oldest。** 美式英语中 elder 用得较少，常直接用 older sister/brother，但 elder than 在任何英语中都是错误的。
+
+---
+
+## however 引导让步状语从句（= no matter how）
+
+**含义：** however 作连词时引导让步状语从句，表示“无论多么……、不管怎样……”，相当于 **no matter how**。结构的核心是：however 后面必须先接形容词或副词，再接正常陈述语序的从句。
+
+### 基本结构
+
+**However + adj./adv. + 主语 + 谓语，主句**
+
+- **However hard** it rained, they continued the football match.（无论雨下得多大，他们仍继续比赛。）
+- **However difficult** the task is, we must finish it on time.（无论任务多难，我们都必须按时完成。）
+- **However carefully** you drive, accidents can still happen.（无论你开车多小心，事故仍可能发生。）
+- **However much** he tried, he could not open the locked door.（无论他怎么努力，都打不开那扇锁着的门。）
+
+### = no matter how 的替换
+
+- **No matter how hard** it rained, they continued the match.
+- **No matter how difficult** the task is, we must finish it.
+- **No matter how carefully** you drive, accidents can happen.
+- **No matter how much** he tried, he couldn't open the door.
+
+> ⚠️ 语序陷阱：however/no matter how 修饰形容词或副词时，**形容词/副词必须紧跟在 however 后面**，不能按中文语序说成 ❌ However it is difficult...；应说 ✅ However difficult it is...。
+
+### however 的两种常见用法对比
+
+| 用法 | 含义 | 结构/标点 | 例句 |
+|------|------|-----------|------|
+| 连词，引导让步从句 | 无论多么 | However + adj./adv. + 主谓 | However cold it is, she runs every morning. |
+| 连接副词，表转折 | 然而、不过 | 常作插入语，用逗号/分号隔开 | It was cold. However, she went running. |
+
+转折义例句：
+
+- The task was tiring; **however**, nobody wanted to give up.（任务很累，然而没人想放弃。）
+- The results were not perfect. They were, **however**, encouraging.（结果并不完美，不过令人鼓舞。）
+
+> ⚠️ 写作区分：表“然而”时，however 不能直接用逗号连接两个独立句子：❌ It was late, however, he kept working. 应改为 It was late. However, he kept working. 或 It was late; however, he kept working.
+
+---
+
+## get + 过去分词：口语化被动与状态变化
+
+**含义：** “get + 过去分词”是口语中常见的结构，可表示被动含义，也可表示主语进入某种状态。它比“be + 过去分词”更强调**变化、结果或突发经历**，常见于日常语境和固定习语。
+
+### 用法 1：get + done 表示被动或遭遇
+
+- Be careful, or you'll **get hurt**.（小心，否则你会受伤。）
+- His bike **got stolen** outside the library.（他的自行车在图书馆外被偷了。）
+- The workers **got paid** at the end of each week.（工人们每周末领工资。）
+- Did your car **get damaged** in the storm?（你的车在暴风雨中受损了吗？）
+
+> ⚠️ get 被动通常不与明确的 by sb. 施动者搭配，若要强调动作执行者，正式文体中优先用 be 被动：The bike was stolen by a professional thief.
+
+### 用法 2：get + done 表示“完成某事；使某事被做”
+
+- I need to **get my hair cut** this weekend.（这周末我得去理发。）
+- Have you **got your homework finished** yet?（你作业做完了吗？）
+- We must **get the work done** before six o'clock.（我们必须在六点前把工作完成。）
+
+这里的“get + 宾语 + 过去分词”与 **have sth. done** 接近，表示安排他人完成或使某事处于完成状态。
+
+### 常见 get + 过去分词习语
+
+| 结构 | 含义 | 例句 |
+|------|------|------|
+| get married | 结婚 | They got married last spring. |
+| get dressed | 穿好衣服 | I got dressed quickly and left. |
+| get lost | 迷路 | We got lost in the old town. |
+| get changed | 换衣服 | Wait here while I get changed. |
+| get drunk | 喝醉 | He got drunk at the party. |
+| get excited | 变得兴奋 | The children got excited before the trip. |
+| get used/accustomed to | 习惯于 | I got used to the night shift. |
+| get prepared | 做好准备 | We got prepared for the exam. |
+
+### get done 与 be done 的区别
+
+| 对比项 | get + done | be + done |
+|--------|------------|-----------|
+| 语体 | 口语、非正式 | 口语和正式文体均可 |
+| 语义重点 | 状态变化、突发结果 | 动作或状态本身 |
+| 施动者 by... | 较少使用 | 可自然接 by sb. |
+| 常见搭配 | married、dressed、lost、hurt、stolen | 所有及物动词的被动形式 |
+| 例句 | He got injured in the game. | He was injured by a falling ball. |
+
+> ⚠️ 非正式写作和日常口语可以使用 get done；正式报告、学术写作或强调动作执行者时，应优先使用 be + 过去分词。get 的过去式为 got，美式英语中 past participle 常用 gotten（如 has gotten better），但“get + 过去分词”结构中仍根据具体动词变形：gotten changed 在美式口语中也可能出现。
